@@ -24,7 +24,7 @@ $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 
 $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 
-<p align="center"><img src="https://github.com/user-attachments/assets/62221237-fd0f-449e-8dc4-deefb5d4ffe7"  align="left" width="15%" /></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/62221237-fd0f-449e-8dc4-deefb5d4ffe7"  align="left" width="10%" /></p>
 </p>
 
 ${{\color{#d63062}\small{\textsf{BE WARNED: We will do a light investigation of your account to make sure you are not problematic. }}}}$ ${{\color{#d63062}\small{\textsf{If we happen to include someone problematic then immediately report to us with proof }}}}$ here
