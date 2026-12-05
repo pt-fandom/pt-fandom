@@ -1,6 +1,17 @@
 
+<p align="center">
+<img src="https://hits.sh/github.com/pt-fandom.svg?style=flat-square&label=VISITORS&color=FFFFFF&labelColor=344A93">     
+</p>
+
 $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 
-Are you tired of trying to find your fandom in other Pony Town title accounts? Well, you are in luck! On this account, everyone's fandoms will be categorised separately! 
+<p align="center">
+  Are you tired of trying to find your fandom in other Pony Town title accounts? Well, you are in luck! On this account, everyone's fandoms will be categorised separately! 
+  <br>
+  $${\color{#9695DE} Nominate ㅤyourself ㅤor ㅤothers }$$
+  here!!
+</p>
 
-Nominate yourself or others here!!
+$${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
+
+${{\color{#FFCCAF}\small{\textsf{BE WARNED: We will do a light investigation of your account to make sure you are not problematic. }}}}$ ${{\color{#FFCCAF}\small{\textsf{If we happen to include someone problematic then immediately report to us with proof }}}}$ here
