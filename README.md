@@ -22,12 +22,6 @@ $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
   <a href="https://ptfandoms.atabook.org/">here</a>!!
 </p>
 
-<p align="center">
-  <br>
-  <br>
- ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
-</p>
-
 
 $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 
@@ -36,3 +30,11 @@ $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 
 ${{\color{#d63062}\small{\textsf{BE WARNED: We will do a light investigation of your account to make sure you are not problematic. }}}}$ ${{\color{#d63062}\small{\textsf{If we happen to include someone problematic then immediately report to us with proof }}}}$ here
 ${{\color{#d63062}\small{\textsf{To avoid spam: We will only accept GitHub users that has effort put into their profile. Lazy GitHub profiles will NOT be accepted. }}}}$ 
+
+<br>
+
+<p align="center">
+  <br>
+  <br>
+ ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
+</p>
