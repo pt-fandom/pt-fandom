@@ -16,7 +16,7 @@
 $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 
 <p align="center">
-  Are you tired of trying to find your fandom in other Pony Town title accounts? Well, you are in luck! On this account, everyone's fandoms will be categorised separately! 
+  Are you tired of trying to find your fandom in other Pony Town title accounts? Well, you are in luck! On this account, everyone's fandoms will be categorised separately! Just list down your GitHub user, the character and the fandom you would like to represent! We will only accept ONE representation of every character so.. First come first serve!
   <br>
   $${\color{#C2A3A3} Nominate ㅤyourself ㅤor ㅤothers }$$
   here!!
