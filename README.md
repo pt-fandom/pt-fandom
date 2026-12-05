@@ -18,7 +18,7 @@ $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 <p align="center">
   Are you tired of trying to find your fandom in other Pony Town title accounts? Well, you are in luck! On this account, everyone's fandoms will be categorised separately! Just list down your GitHub user, the character and the fandom you would like to represent! We will only accept ONE representation of every character so.. First come first serve!
   <br>
-  <img src="https://github.com/user-attachments/assets/9f699485-b27e-44b0-8537-73aa5bfe5567" width="5%" />
+  <img src="https://github.com/user-attachments/assets/9f699485-b27e-44b0-8537-73aa5bfe5567" width="3%" />
   $${\color{#C2A3A3} Nominate ㅤyourself ㅤor ㅤothers }$$
   <a href="https://ptfandoms.atabook.org/">here</a>!!
 </p>
