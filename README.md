@@ -37,5 +37,9 @@ ${{\color{#d63062}\small{\textsf{To avoid spam: We will only accept GitHub users
 <p align="center">
   <br>
   <br>
- ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
+  
+<img src="https://github.com/user-attachments/assets/6eed80f3-fcb7-4369-b73c-fb1f5698e23f" width="60%" />
+
 </p>
+
+
