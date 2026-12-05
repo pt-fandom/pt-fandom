@@ -7,6 +7,10 @@
 <img src="https://hits.sh/github.com/pt-fandom.svg?style=flat-square&label=VISITORS&color=FFFFFF&labelColor=B7786B">     
 </p>
 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/08a306ef-9947-4eb1-91f9-75afc63b793a" width="60%" />
+</p>
+
 $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 
 <p align="center">
