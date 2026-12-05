@@ -1,7 +1,10 @@
-<img src="https://github.com/user-attachments/assets/1d0a0e36-9003-442a-a486-b3f404fe13df" width="50%" />
 
 <p align="center">
-<img src="https://hits.sh/github.com/pt-fandom.svg?style=flat-square&label=VISITORS&color=FFFFFF&labelColor=344A93">     
+<img src="https://github.com/user-attachments/assets/1d0a0e36-9003-442a-a486-b3f404fe13df" width="25%" />
+</p>
+
+<p align="center">
+<img src="https://hits.sh/github.com/pt-fandom.svg?style=flat-square&label=VISITORS&color=FFFFFF&labelColor=B7786B">     
 </p>
 
 $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
@@ -9,7 +12,7 @@ $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 <p align="center">
   Are you tired of trying to find your fandom in other Pony Town title accounts? Well, you are in luck! On this account, everyone's fandoms will be categorised separately! 
   <br>
-  $${\color{#9695DE} Nominate ㅤyourself ㅤor ㅤothers }$$
+  $${\color{#C2A3A3} Nominate ㅤyourself ㅤor ㅤothers }$$
   here!!
 </p>
 
