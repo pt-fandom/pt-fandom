@@ -42,5 +42,5 @@ ${{\color{#d63062}\small{\textsf{To avoid spam: We will only accept GitHub users
 
 </p>
 
- ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{(FANDOM)}$
-TBA
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{(DANDY'S WORLD)}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Aminafklol">Aminoafklol</a> is Looey .ᐟ.ᐟ
