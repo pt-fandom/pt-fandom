@@ -28,7 +28,7 @@ $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 <p align="center"><img src="https://github.com/user-attachments/assets/62221237-fd0f-449e-8dc4-deefb5d4ffe7"  align="left" width="10%" /></p>
 </p>
 
-${{\color{#d63062}\small{\textsf{BE WARNED: We will do a light investigation of your account to make sure you are not problematic. }}}}$ ${{\color{#d63062}\small{\textsf{If we happen to include someone problematic then immediately report to us with proof }}}}$ here
+${{\color{#d63062}\small{\textsf{BE WARNED: We will do a light investigation of your account to make sure you are not problematic. }}}}$ ${{\color{#d63062}\small{\textsf{If we happen to include someone problematic then immediately report to us with proof }}}}$   <a href="https://ptfandom.straw.page">here</a>
 ${{\color{#d63062}\small{\textsf{To avoid spam: We will only accept GitHub users that has effort put into their profile. Lazy GitHub profiles will NOT be accepted. }}}}$ 
 
 <br>
