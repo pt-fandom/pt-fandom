@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/1d0a0e36-9003-442a-a486-b3f404fe13df" width="100%" />
+<img src="https://github.com/user-attachments/assets/1d0a0e36-9003-442a-a486-b3f404fe13df" width="50%" />
 
 <p align="center">
 <img src="https://hits.sh/github.com/pt-fandom.svg?style=flat-square&label=VISITORS&color=FFFFFF&labelColor=344A93">     
