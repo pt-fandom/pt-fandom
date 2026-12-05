@@ -44,3 +44,9 @@ ${{\color{#d63062}\small{\textsf{To avoid spam: We will only accept GitHub users
 
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{(DANDY'S  ㅤWORLD)}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Aminafklol">Aminoafklol</a> is Looey .ᐟ.ᐟ
+
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{(PAW  ㅤPATROL)}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> is Marshall the Firepup .ᐟ.ᐟ
+
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{(SOUTH  ㅤPARK)}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CraigTvcker">CraigTvcker</a> is Craig Tucker .ᐟ.ᐟ
