@@ -145,6 +145,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/panacealove">panacealove
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pupmikaw">pupmikaw</a> is JamatoP .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theleaderofnull">theleaderofnull</a> is TheRealSquiddo .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/wifiesh">wifiesh</a> is Wifies .ᐟ.ᐟ
 
 <!-- MHA-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MY  ㅤHERO  ㅤACADEMIA}$
