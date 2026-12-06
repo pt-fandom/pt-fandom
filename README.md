@@ -44,7 +44,7 @@ ${{\color{#d63062}\small{\textsf{To avoid spam: We will only accept GitHub users
 
 <div align="center">
    <details>
-     <summary>$\color{#FFCCAF}{\textsf{ㅤㅤㅤㅤㅤ ABOUTㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
+     <summary>$\color{#b38d99}{\textsf{ㅤㅤㅤㅤㅤ ABOUTㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
     <br>
   <div align="center">
 $${\color{#62809b} Fandoms  ㅤare   ㅤarranged  ㅤalphebatically ㅤ}$$
