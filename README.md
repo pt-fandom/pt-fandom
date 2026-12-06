@@ -257,3 +257,5 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/flowersan02">flowersan02
 <br>
 <p align="center">
 ${{\color{#62809b}\small{\textsf{PS. I do have a main account but I bet no one can guess it....heh.. If anyone can guess it correctly then umm I'll let you have your own special podium. eyes emoji}}}}$ 
+${{\color{#62809b}\small{\textsf{And yes, the account is listed on here.}}}}$
+</p>
