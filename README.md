@@ -183,6 +183,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SHOVELWARE  ㅤBRAIN  ㅤGAME}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/OV-ERTIME">OV-ERTIME</a> is Dancing Banana .ᐟ.ᐟ
 
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SMG4}$
+  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/PuzzIeVision">PuzzIeVision</a> is Mr. Puzzle .ᐟ.ᐟ
+ 
  <!-- SOUTH PARK-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SOUTH  ㅤPARK}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/astronocompass">astronocompass</a> is Kyle Broflovski .ᐟ.ᐟ
@@ -201,9 +204,14 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">Noctur
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TEENAGE  ㅤMUTANT  ㅤNINJA  ㅤTURTLES}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/disorderlyfashion">disorderlyfashion</a> is Raphael .ᐟ.ᐟ
 
+<!-- TELETUBBY-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TELETUBBIES}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/headlessdipsy">headlessdipsy</a> is Dipsy .ᐟ.ᐟ
+ 
  <!-- TSHD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤSUMMER  ㅤHIKARU  ㅤDIED}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Vivsiex">Vivsiex</a> is Hikaru .ᐟ.ᐟ
 
+<!-- UUSMP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{UNSTABLE ㅤUNIVERSE ㅤSMP}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/themacewielder">themacewielder</a> is Wemmbu .ᐟ.ᐟ
