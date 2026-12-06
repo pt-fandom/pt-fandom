@@ -71,5 +71,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CraigTvcker">CraigTvcker
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SPOOKY  ㅤMONTH}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">NocturnalWhisper</a> is Skid's Dad .ᐟ.ᐟ
 
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TEENAGE  ㅤMUTANT  ㅤNINJA  ㅤTURTLES}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/disorderlyfashion">disorderlyfashion</a> is Raphael .ᐟ.ᐟ
+ 
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤSUMMER  ㅤHIKARU  ㅤDIED}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Vivsiex">Vivsiex</a> is Hikaru .ᐟ.ᐟ
