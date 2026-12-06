@@ -54,6 +54,18 @@ $${\color{#62809b} Users  ㅤare   ㅤarranged  ㅤalphebatically ㅤ}$$
   </div>
   </details>
 </div>
+<div align="center">
+   <details>
+     <summary>$\color{#b38d99}{\textsf{ㅤㅤㅤㅤㅤ FOR MCYTsㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
+    <br>
+  <div align="center">
+$${\color{#62809b} MCYT  ㅤand   ㅤSMPs  ㅤare ㅤcategorised   ㅤseparately.}$$
+    <br>
+$${\color{#62809b} Specify  ㅤwhich   ㅤcategory   ㅤ/   ㅤSMP  ㅤyou'd   ㅤlike   ㅤto   ㅤbe   ㅤin. ㅤ}$$
+    <br>
+  </div>
+  </details>
+</div>
 <br>
 
  <!-- CSI-->
