@@ -84,6 +84,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Dandyzworldyuri">Dandyzw
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/hauntwick">hauntwick</a> is Soulvester .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/moe-est">moe-est</a> is Gourdy Holloway .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Sproutkin">Sproutkin</a> is Sprout .ᐟ.ᐟ
 
 <!--DC-->
@@ -117,6 +119,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/xxleoloserxx">xxleoloser
 <!-- HETALIA-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HETALIA}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/UKofGreatBritain">UKofGreatBritain</a> is England / Arthur Kirkland .ᐟ.ᐟ
+
+<!-- HOMESTUCK-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HOMESTUCK}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/L0nleyOperator">L0nelyOperator</a> is John Egbert .ᐟ.ᐟ
 
 <!--KEVIN SPENCER-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KEVIN  ㅤSPENCER}$
@@ -175,6 +181,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{QSMP}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/rickgriimes">rickgriimes</a> is Cellbit .ᐟ.ᐟ
 
+<!--REGRETEVATOR-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{REGRETEVATOR}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/blindidolworship">blindidolworship</a> is Wallter Brickstone .ᐟ.ᐟ
+
 <!-- RE-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RESIDENT  ㅤEVIL}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/nexxiro">nexxiro</a> is Bryan Hodukavich .ᐟ.ᐟ
@@ -211,6 +221,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">Noctur
  <!-- TSHD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤSUMMER  ㅤHIKARU  ㅤDIED}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Vivsiex">Vivsiex</a> is Hikaru .ᐟ.ᐟ
+
+ <!-- UMAMUSUME-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{UMAMUSUME}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/alicornsmokin">alicornsmokin</a> is Tokai Teio .ᐟ.ᐟ
 
 <!-- UUSMP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{UNSTABLE ㅤUNIVERSE ㅤSMP}$
