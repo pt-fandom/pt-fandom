@@ -51,7 +51,7 @@ $${\color{#62809b} Fandoms  ㅤare   ㅤarranged  ㅤalphebatically ㅤ}$$
     <br>
 $${\color{#62809b} Users  ㅤare   ㅤarranged  ㅤalphebatically ㅤ}$$
     <br>
-    If there are any mistakes such as a typo, misassignment, broken links etc. Please notify me IMMEDIATESLY on my StrawPage, ATA or whisper me if you come across me on Pony Town. 
+    If there are any mistakes such as a typo, misassignment, broken links etc. Please notify me IMMEDIATELY on my StrawPage, ATA or whisper me if you come across me on Pony Town. 
     <br>
   </div>
   </details>
