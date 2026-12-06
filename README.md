@@ -156,4 +156,4 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">Noctur
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Vivsiex">Vivsiex</a> is Hikaru .ᐟ.ᐟ
 
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{UNSTABLE ㅤUNIVERSE ㅤSMP}$
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/themacewielder">theleaderofnull</a> is Wemmbu .ᐟ.ᐟ
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/themacewielder">themacewielder</a> is Wemmbu .ᐟ.ᐟ
