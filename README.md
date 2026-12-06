@@ -87,6 +87,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/farronhart">farronhart</
   <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CloveredFields">CloveredFields</a> is Directorfies .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Gatita-here">Gatita-here</a> is GroxMC .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pupmikaw">pupmikaw</a> is JamatoP .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theleaderofnull">theleaderofnull</a> is TheRealSquiddo .ᐟ.ᐟ
