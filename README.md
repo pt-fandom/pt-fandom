@@ -100,7 +100,7 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/timstalkerdrake">timstal
 
 <!--DOCTOR WHO-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DOCTOR  ㅤWHO}$
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fourthdoctor">bannysuperman</a> is The Doctor .ᐟ.ᐟ
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fourthdoctor">fourthdoctor</a> is The Doctor .ᐟ.ᐟ
 
 <!--F1-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORMULA ㅤ1}$
