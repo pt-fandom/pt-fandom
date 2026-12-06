@@ -44,12 +44,14 @@ ${{\color{#d63062}\small{\textsf{To avoid spam: We will only accept GitHub users
 
 <div align="center">
    <details>
-     <summary>$\color{#b38d99}{\textsf{ㅤㅤㅤㅤㅤ ABOUTㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
+     <summary>$\color{#b38d99}{\textsf{ㅤㅤㅤㅤㅤ NOTEㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
     <br>
   <div align="center">
 $${\color{#62809b} Fandoms  ㅤare   ㅤarranged  ㅤalphebatically ㅤ}$$
     <br>
 $${\color{#62809b} Users  ㅤare   ㅤarranged  ㅤalphebatically ㅤ}$$
+    <br>
+    If there are any mistakes such as a typo, misassignment, broken links etc. Please notify me IMMEDIATESLY on my StrawPage, ATA or whisper me if you come across me on Pony Town. 
     <br>
   </div>
   </details>
@@ -96,6 +98,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sketchyremorse">sketchyr
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/timstalkerdrake">timstalkerdrake</a> is Tim Drake .ᐟ.ᐟ
 
+<!--DOCTOR WHO-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DOCTOR  ㅤWHO}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fourthdoctor">bannysuperman</a> is The Doctor .ᐟ.ᐟ
 
 <!--F1-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORMULA ㅤ1}$
@@ -124,6 +129,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/farronhart">farronhart</
 <!--MCU-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MARVEL  ㅤCINEMATIC  ㅤUNIVERSE}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/man0fMetal">man0fMetal</a> is Tony Stark .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SOILMENT">SOILMENT</a> is Wanda Maximoff .ᐟ.ᐟ
 
 <!-- MCYT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MCYT}$
