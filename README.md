@@ -78,11 +78,17 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/autopskeis">autopskeis</
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DANDY'S  ㅤWORLD}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Aminafklol">Aminoafklol</a> is Looey .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ASTROSLAMENT">ASTROSLAMENT</a> is Delilah Keen .ᐟ.ᐟ
+
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/celebratorycandies">celebratorycandies</a> is Yatta .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CosmoThePastryy">CosmoThePastryy</a> is Cosmo The Pastry .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Dandyzworldyuri">Dandyzworldyuri</a> is Dioda .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devanreedirl">devanreedirl</a> is Devan Reed .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/glistenzy">glistenzy</a> is Glisten .ᐟ.ᐟ 🐰
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/hauntwick">hauntwick</a> is Soulvester .ᐟ.ᐟ
 <br>
@@ -118,7 +124,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/albonalmond">albonaalmon
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORSAKEN}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/D3V0TION">D3V0TION</a> is Two Time .ᐟ.ᐟ
 <br>
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theultimatekohamster">theultimatekohamster</a> is iTrapped .ᐟ.ᐟ
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/D3V0TION">D3V0TION</a> is Two Time .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SONNELLINOENTHUSIAST">SONNELLINOENRHUSIAST</a> is Mafioso .ᐟ.ᐟ
  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .ᐟ.ᐟ
 
@@ -241,3 +249,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">Noctur
 <!-- UUSMP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{UNSTABLE ㅤUNIVERSE ㅤSMP}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/themacewielder">themacewielder</a> is Wemmbu .ᐟ.ᐟ
+
+<!--WAAPP-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{WORK  ㅤAT  ㅤA  ㅤPIZZA  ㅤPLACE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/flowersan02">flowersan02</a> is Elliot .ᐟ.ᐟ
+
