@@ -84,6 +84,19 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/hauntwick">hauntwick</a>
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Sproutkin">Sproutkin</a> is Sprout .ᐟ.ᐟ
 
+<!--DC-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DC}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/bannysuperman">bannysuperman</a> is Superman .ᐟ.ᐟ
+ <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DucksEatBreads">DucksEatBreads</a> is John Constatine .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/hood-net">hood-net</a> is Jason Todd .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sketchyremorse">sketchyremorse</a> is Stephanie Brown .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/timstalkerdrake">timstalkerdrake</a> is Tim Drake .ᐟ.ᐟ
+
+
 <!--F1-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORMULA ㅤ1}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/albonalmond">albonaalmond</a> is Alex Albon .ᐟ.ᐟ
@@ -120,6 +133,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CloveredFields">Clovered
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Gatita-here">Gatita-here</a> is GroxMC .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/panacealove">panacealove</a> is Parrotx2 .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pupmikaw">pupmikaw</a> is JamatoP .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theleaderofnull">theleaderofnull</a> is TheRealSquiddo .ᐟ.ᐟ
@@ -141,6 +156,11 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 <!-- PIZZA GAME BETA-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PIZZA  ㅤGAME  ㅤBETA}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NikaMokochi">NikaMokochi</a> is Pizza Guy .ᐟ.ᐟ
+
+<!--POKEMON-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{POKEMON}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cashreggister">cashreggister</a> is Goomy .ᐟ.ᐟ
+ 
 
 <!--QSMP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{QSMP}$
