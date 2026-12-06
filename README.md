@@ -42,6 +42,9 @@ ${{\color{#d63062}\small{\textsf{To avoid spam: We will only accept GitHub users
 
 </p>
 
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{CRIME  ㅤSCENE  ㅤINVESTIGATION}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/autopskeis">autopskeis</a> is Greg Sanders .ᐟ.ᐟ
+
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DANDY'S  ㅤWORLD}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Aminafklol">Aminoafklol</a> is Looey .ᐟ.ᐟ
 
@@ -51,6 +54,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theleaderofnull">thelead
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PAW  ㅤPATROL}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> is Marshall the Firepup .ᐟ.ᐟ
 
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SHOVELWARE  ㅤBRAIN  ㅤGAME}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/OV-ERTIME">OV-ERTIME</a> is Dancing Banana .ᐟ.ᐟ
+ 
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SOUTH  ㅤPARK}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/astronocompass">astronocompass</a> is Kyle Broflovski .ᐟ.ᐟ
  <br>
