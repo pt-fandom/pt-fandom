@@ -117,6 +117,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CraigTvcker">CraigTvcker</a> is Craig Tucker .ᐟ.ᐟ
  <br>
+  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/jimthann">jimthann</a> is Clyde Donovan .ᐟ.ᐟ
+ <br>
   $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/terrancemephesto">terrancemephesto</a> is Jason White .ᐟ.ᐟ
 
 <!-- SPOOKY MONTH-->
