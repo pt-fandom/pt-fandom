@@ -52,6 +52,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Aminafklol">Aminoafklol<
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/farronhart">farronhart</a> is Riku .ᐟ.ᐟ
 
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MCYT}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/B00SF3R">B00SF3R</a> is Boosfer .ᐟ.ᐟ
+  <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CloveredFields">CloveredFields</a> is Directorfies .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theleaderofnull">theleaderofnull</a> is TheRealSquiddo .ᐟ.ᐟ
 
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PAW  ㅤPATROL}$
