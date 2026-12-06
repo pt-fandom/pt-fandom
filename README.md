@@ -116,6 +116,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/albonalmond">albonaalmon
 
 <!-- FORSAKEN-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORSAKEN}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/D3V0TION">D3V0TION</a> is Two Time .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theultimatekohamster">theultimatekohamster</a> is iTrapped .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .ᐟ.ᐟ
 
 <!-- GENSHIN IMPACT-->
