@@ -48,14 +48,20 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/autopskeis">autopskeis</
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DANDY'S  ㅤWORLD}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Aminafklol">Aminoafklol</a> is Looey .ᐟ.ᐟ
 
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KINGDOM  ㅤHEARTS}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/farronhart">farronhart</a> is Riku .ᐟ.ᐟ
+
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MCYT}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theleaderofnull">theleaderofnull</a> is TheRealSquiddo .ᐟ.ᐟ
 
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PAW  ㅤPATROL}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> is Marshall the Firepup .ᐟ.ᐟ
 
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PIZZA  ㅤGAME  ㅤBETA}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NikaMokochi">NikaMokochi</a> is Dancing Banana .ᐟ.ᐟ
+
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SHOVELWARE  ㅤBRAIN  ㅤGAME}$
- $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/OV-ERTIME">OV-ERTIME</a> is Dancing Banana .ᐟ.ᐟ
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/OV-ERTIME">OV-ERTIME</a> is Pizza Guy .ᐟ.ᐟ
  
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SOUTH  ㅤPARK}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/astronocompass">astronocompass</a> is Kyle Broflovski .ᐟ.ᐟ
