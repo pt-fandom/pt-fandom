@@ -70,6 +70,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Sproutkin">Sproutkin</a>
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORSAKEN}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .ᐟ.ᐟ
 
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HETALIA}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/UKofGreatBritain">UKofGreatBritain</a> is England / Arthur Kirkland .ᐟ.ᐟ
+
 <!--KEVIN SPENCER-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KEVIN  ㅤSPENCER}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TimothyMcNaughton">TimothyMcNaughton</a> is Timothy McNaughton .ᐟ.ᐟ
