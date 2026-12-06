@@ -87,7 +87,7 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Sproutkin">Sproutkin</a>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .ᐟ.ᐟ
 
 <!-- GENSHIN IMPACT-->
- ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{GENSHIN IMPACT}$
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{GENSHIN  ㅤIMPACT}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/xxleoloserxx">xxleoloserxx</a> is Barbara .ᐟ.ᐟ
 
 <!-- HETALIA-->
