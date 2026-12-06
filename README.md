@@ -88,6 +88,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/hauntwick">hauntwick</a>
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/moe-est">moe-est</a> is Gourdy Holloway .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MrNovalite">MrNovalite</a> is Astro Novalite .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Sproutkin">Sproutkin</a> is Sprout .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/stinkyrustyfork">stinkyrustyfork</a> is Shrimpo The Shrimp .ᐟ.ᐟ
