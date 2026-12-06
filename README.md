@@ -42,6 +42,20 @@ ${{\color{#d63062}\small{\textsf{To avoid spam: We will only accept GitHub users
 
 </p>
 
+<div align="center">
+   <details>
+     <summary>$\color{#FFCCAF}{\textsf{ㅤㅤㅤㅤㅤ ABOUTㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
+    <br>
+  <div align="center">
+$${\color{#62809b} Fandoms  ㅤare   ㅤarranged  ㅤalphebatically ㅤ}$$
+    <br>
+$${\color{#62809b} Users  ㅤare   ㅤarranged  ㅤalphebatically ㅤ}$$
+    <br>
+  </div>
+  </details>
+</div>
+<br>
+
  <!-- CSI-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{CRIME  ㅤSCENE  ㅤINVESTIGATION}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/autopskeis">autopskeis</a> is Greg Sanders .ᐟ.ᐟ
