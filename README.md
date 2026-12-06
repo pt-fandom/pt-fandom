@@ -80,6 +80,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Aminafklol">Aminoafklol<
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/celebratorycandies">celebratorycandies</a> is Yatta .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CosmoThePastryy">CosmoThePastryy</a> is Cosmo The Pastry .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Dandyzworldyuri">Dandyzworldyuri</a> is Dioda .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/hauntwick">hauntwick</a> is Soulvester .ᐟ.ᐟ
