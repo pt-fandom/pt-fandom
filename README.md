@@ -80,7 +80,13 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/celebratorycandies">cele
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Dandyzworldyuri">Dandyzworldyuri</a> is Dioda .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/hauntwick">hauntwick</a> is Soulvester .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Sproutkin">Sproutkin</a> is Sprout .ᐟ.ᐟ
+
+<!--F1-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORMULA ㅤ1}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/albonalmond">albonaalmond</a> is Alex Albon .ᐟ.ᐟ
 
 <!-- FORSAKEN-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORSAKEN}$
