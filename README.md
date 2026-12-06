@@ -89,6 +89,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/astronocompass">astronocompass</a> is Kyle Broflovski .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CraigTvcker">CraigTvcker</a> is Craig Tucker .ᐟ.ᐟ
+ <br>
+  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/terrancemephesto">terrancemephesto</a> is Jason White .ᐟ.ᐟ
 
 <!-- SPOOKY MONTH-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SPOOKY  ㅤMONTH}$
