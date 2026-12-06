@@ -102,6 +102,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TimothyMcNaughton">Timot
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KINGDOM  ㅤHEARTS}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/farronhart">farronhart</a> is Riku .ᐟ.ᐟ
 
+<!--MCU-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MARVEL  ㅤCINEMATIC  ㅤUNIVERSE}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/man0fMetal">man0fMetal</a> is Tony Stark .ᐟ.ᐟ
+
 <!-- MCYT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MCYT}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/B00SF3R">B00SF3R</a> is Boosfer .ᐟ.ᐟ
@@ -117,6 +121,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theleaderofnull">thelead
 <!-- MHA-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MY  ㅤHERO  ㅤACADEMIA}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/purrrest">purrrest</a> is Izuku Midoriya .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teamsIeep">teamsIeep</a> is Fuyumi Todoroki .ᐟ.ᐟ
 
 <!-- OUR SUNNY DAYS-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{OUR  ㅤSUNNY  ㅤDAYS}$
@@ -129,6 +135,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 <!-- PIZZA GAME BETA-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PIZZA  ㅤGAME  ㅤBETA}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NikaMokochi">NikaMokochi</a> is Pizza Guy .ᐟ.ᐟ
+
+<!--QSMP-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{QSMP}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/rickgriimes">rickgriimes</a> is Cellbit .ᐟ.ᐟ
 
 <!-- RE-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RESIDENT  ㅤEVIL}$
