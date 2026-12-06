@@ -86,6 +86,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CloveredFields">Clovered
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theleaderofnull">theleaderofnull</a> is TheRealSquiddo .ᐟ.ᐟ
 
+<!-- MHA-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MY  ㅤHERO  ㅤACADEMIA}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/purrrest">purrrest</a> is Izuku Midoriya .ᐟ.ᐟ
+
 <!-- PAW PATROL-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PAW  ㅤPATROL}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> is Marshall the Firepup .ᐟ.ᐟ
@@ -93,6 +97,11 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 <!-- PIZZA GAME BETA-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PIZZA  ㅤGAME  ㅤBETA}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NikaMokochi">NikaMokochi</a> is Pizza Guy .ᐟ.ᐟ
+
+<!-- RE-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RESIDENT  ㅤEVIL}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/nexxiro">nexxiro</a> is Bryan Hodukavich .ᐟ.ᐟ
+
 
  <!-- SHOVERLWARSE BRAIN GAME-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SHOVELWARE  ㅤBRAIN  ㅤGAME}$
