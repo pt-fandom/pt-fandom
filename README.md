@@ -76,7 +76,7 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/autopskeis">autopskeis</
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DANDY'S  ㅤWORLD}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Aminafklol">Aminoafklol</a> is Looey .ᐟ.ᐟ
 <br>
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/celebratorycandies">celebratory</a> is Yatta .ᐟ.ᐟ
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/celebratorycandies">celebratorycandies</a> is Yatta .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Dandyzworldyuri">Dandyzworldyuri</a> is Dioda .ᐟ.ᐟ
 <br>
