@@ -70,9 +70,20 @@ $${\color{#62809b} Specify  ㅤwhich   ㅤcategory   ㅤ/   ㅤSMP  ㅤyou'd   �
 </div>
 <br>
 
+<!--BFDI-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{BATTLE  ㅤFOR  ㅤDREAM  ㅤISLAND}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sweetdovey">sweetdovey</a> is One .ᐟ.ᐟ
+
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{BUNGO  ㅤSTRAY  ㅤDOGS}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/08clipse">08clipse</a> is Osamu Dazai .ᐟ.ᐟ
+
  <!-- CSI-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{CRIME  ㅤSCENE  ㅤINVESTIGATION}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/autopskeis">autopskeis</a> is Greg Sanders .ᐟ.ᐟ
+
+<!--CH-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{COUNTRYHUMANS}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SouHeroiDoMar">SouHeroiDoMar</a> is Portugal .ᐟ.ᐟ
 
 <!-- DW-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DANDY'S  ㅤWORLD}$
