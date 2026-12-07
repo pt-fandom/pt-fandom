@@ -120,13 +120,21 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fourthdoctor">fourthdoct
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORMULA ㅤ1}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/albonalmond">albonaalmond</a> is Alex Albon .ᐟ.ᐟ
 
+<!--FLOOD ESCAPE-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FLOOD  ㅤESCAPE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Crazybloxer">Crazybloxer</a> is Crazyblox .ᐟ.ᐟ
+
 <!-- FORSAKEN-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORSAKEN}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/D3V0TION">D3V0TION</a> is Two Time .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Jeverus">Jeverus</a> is Slasher .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SONNELLINOENTHUSIAST">SONNELLINOENRHUSIAST</a> is Mafioso .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theultimatekohamster">theultimatekohamster</a> is iTrapped .ᐟ.ᐟ
+ <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zackingaround">zackingaround</a> is Chance .ᐟ.ᐟ
  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .ᐟ.ᐟ
 
@@ -142,6 +150,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/xxleoloserxx">xxleoloser
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HOMESTUCK}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/L0nleyOperator">L0nelyOperator</a> is John Egbert .ᐟ.ᐟ
 
+<!--JJBA-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{JOJO'S  ㅤBIZARRE  ㅤADVENTURE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NARCISSISTICPERSONALITYDISORDER">NARCISSISTICPERSONALITYDISORDER</a> is Diego  Brando .ᐟ.ᐟ
+
 <!--KEVIN SPENCER-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KEVIN  ㅤSPENCER}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TimothyMcNaughton">TimothyMcNaughton</a> is Timothy McNaughton .ᐟ.ᐟ
@@ -149,6 +161,14 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TimothyMcNaughton">Timot
 <!-- KINGDOM HEARTS-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KINGDOM  ㅤHEARTS}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/farronhart">farronhart</a> is Riku .ᐟ.ᐟ
+
+<!--Loomian Legacy-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LOOMIAN  ㅤLEGACY}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/dr-vanta">dr-vanta</a> is Dr. Vanta .ᐟ.ᐟ
+
+<!--LOVE AND DEEPSPACE-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LOVE  ㅤAND  ㅤDEEPSPACE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</a> is Rafayel .ᐟ.ᐟ
 
 <!--MCU-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MARVEL  ㅤCINEMATIC  ㅤUNIVERSE}$
@@ -193,7 +213,6 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 <!--POKEMON-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{POKEMON}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cashreggister">cashreggister</a> is Goomy .ᐟ.ᐟ
- 
 
 <!--QSMP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{QSMP}$
@@ -202,16 +221,28 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 <!--REGRETEVATOR-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{REGRETEVATOR}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/blindidolworship">blindidolworship</a> is Wallter Brickstone .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MissingTextuer">MissingTextuer</a> is Fangsworth .ᐟ.ᐟ
 
 <!-- RE-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RESIDENT  ㅤEVIL}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/nexxiro">nexxiro</a> is Bryan Hodukavich .ᐟ.ᐟ
 
+<!--ROBLOX-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ROBLOX}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/UNLEASH-NOLI">UNLEASH-NOLI</a> is Noli .ᐟ.ᐟ
+
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SAIKI  ㅤK}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kiwiconiccc">kiwiconiccc</a> is Saiki Kusuo .ᐟ.ᐟ
+
  <!-- SHOVERLWARSE BRAIN GAME-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SHOVELWARE  ㅤBRAIN  ㅤGAME}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/OV-ERTIME">OV-ERTIME</a> is Dancing Banana .ᐟ.ᐟ
 
+<!--SMG4-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SMG4}$
+  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MxPuzzles">MxPuzzles</a> is Mr. Wpnz .ᐟ.ᐟ
+ <br>
   $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/PuzzIeVision">PuzzIeVision</a> is Mr. Puzzle .ᐟ.ᐟ
  
  <!-- SOUTH PARK-->
