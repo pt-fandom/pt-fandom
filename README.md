@@ -173,6 +173,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TimothyMcNaughton">Timot
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KINGDOM  ㅤHEARTS}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/farronhart">farronhart</a> is Riku .ᐟ.ᐟ
 
+<!--LC-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LIMBUS  ㅤCOMPANY}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/THE-DREAMENDING">DREAMENDING</a> is Sancho .ᐟ.ᐟ
+
 <!--Loomian Legacy-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LOOMIAN  ㅤLEGACY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/dr-vanta">dr-vanta</a> is Dr. Vanta .ᐟ.ᐟ
