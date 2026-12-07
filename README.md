@@ -152,10 +152,6 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{GENSHIN  ㅤIMPACT}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/xxleoloserxx">xxleoloserxx</a> is Barbara .ᐟ.ᐟ
 
-<!-- HETALIA-->
- ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HETALIA}$
- $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/UKofGreatBritain">UKofGreatBritain</a> is England / Arthur Kirkland .ᐟ.ᐟ
-
 <!-- HOMESTUCK-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HOMESTUCK}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/L0nleyOperator">L0nelyOperator</a> is John Egbert .ᐟ.ᐟ
