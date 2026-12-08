@@ -110,6 +110,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Sproutkin">Sproutkin</a>
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/stinkyrustyfork">stinkyrustyfork</a> is Shrimpo The Shrimp .ᐟ.ᐟ
 
+<!--DANGANRONPA-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DANGANRONPA}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Toko Fukuawa .ᐟ.ᐟ
+
 <!--DC-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DC}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/bannysuperman">bannysuperman</a> is Superman .ᐟ.ᐟ
@@ -118,17 +122,38 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DucksEatBreads">DucksEat
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/hood-net">hood-net</a> is Jason Todd .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/JAWS0DEATH">JAWS0DEATH</a> is Batman Beyond .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sketchyremorse">sketchyremorse</a> is Stephanie Brown .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/timstalkerdrake">timstalkerdrake</a> is Tim Drake .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/waynesheir">waynesheir</a> is Damian Wayne .ᐟ.ᐟ
+
+<!--DOD-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DIE  ㅤOF  ㅤDEATH}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/dr-vanta">dr-vanta</a> is Artful .ᐟ.ᐟ
+ <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/earl-grey-mp4">earl-grey-mp4</a> is Mequot .ᐟ.ᐟ
+ <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pastellcloudyy">pastellcloudyy</a> is Pretence .ᐟ.ᐟ
+ <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/star-employee">star-employee</a> is Harken .ᐟ.ᐟ
 
 <!--DOCTOR WHO-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DOCTOR  ㅤWHO}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fourthdoctor">fourthdoctor</a> is The Doctor .ᐟ.ᐟ
 
+<!--ETM-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{EPIC  ㅤTHE  ㅤMUSICAL}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Circe .ᐟ.ᐟ
+
 <!--F1-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORMULA ㅤ1}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/albonalmond">albonaalmond</a> is Alex Albon .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/antoneIIi">antoneIIi</a> is Oscar Piastri .ᐟ.ᐟ
+
 
 <!--FLOOD ESCAPE-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FLOOD  ㅤESCAPE}$
@@ -150,7 +175,13 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .
 
 <!-- GENSHIN IMPACT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{GENSHIN  ㅤIMPACT}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/scythe-phightingl0ver">scythe-phightingl0ver</a> is Sangonomiya Kokomi .ᐟ.ᐟ
+<br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Xingqiukisser">Xingqiukisser</a> is Xingqiu .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/xxleoloserxx">xxleoloserxx</a> is Barbara .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zandiik">zandiik</a> is Dotorre .ᐟ.ᐟ
 
 <!-- HOMESTUCK-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HOMESTUCK}$
@@ -159,6 +190,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/L0nleyOperator">L0nelyOp
 <!--JJBA-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{JOJO'S  ㅤBIZARRE  ㅤADVENTURE}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NARCISSISTICPERSONALITYDISORDER">NARCISSISTICPERSONALITYDISORDER</a> is Diego  Brando .ᐟ.ᐟ
+<br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kiwiconiccc">kiwiconiccc</a> is Jean Pierre Polnareff .ᐟ.ᐟ
 
 <!--KEVIN SPENCER-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KEVIN  ㅤSPENCER}$
@@ -182,6 +215,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</
 
 <!--MCU-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MARVEL  ㅤCINEMATIC  ㅤUNIVERSE}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/2099s">2099s</a> is Miguel O'Hara .ᐟ.ᐟ
+<br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/man0fMetal">man0fMetal</a> is Tony Stark .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SOILMENT">SOILMENT</a> is Wanda Maximoff .ᐟ.ᐟ
@@ -198,15 +233,31 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/panacealove">panacealove
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pupmikaw">pupmikaw</a> is JamatoP .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sp2ke">sp2ke</a> is Spoke .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theleaderofnull">theleaderofnull</a> is TheRealSquiddo .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/viimsey">viimsey</a> is Ashswag .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/wifiesh">wifiesh</a> is Wifies .ᐟ.ᐟ
+
+<!--MC ARG-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MINECRAFT  ㅤARG}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Kane204">Kane204</a> is Kane204 .ᐟ.ᐟ
+
+<!--MIRACULOUS-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MIRACULOUS  ㅤLADYBUG}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/viimsey">viimsey</a> is Viperion .ᐟ.ᐟ
 
 <!-- MHA-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MY  ㅤHERO  ㅤACADEMIA}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/purrrest">purrrest</a> is Izuku Midoriya .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teamsIeep">teamsIeep</a> is Fuyumi Todoroki .ᐟ.ᐟ
+
+<!--NSO-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{NEEDY  ㅤSTREAMER  ㅤOVERLOAD}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kaangeI">kaangeI</a> is K-angel .ᐟ.ᐟ
 
 <!-- OUR SUNNY DAYS-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{OUR  ㅤSUNNY  ㅤDAYS}$
@@ -215,6 +266,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MYBRIGHTESTST4R">MYBRIGH
 <!-- PAW PATROL-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PAW  ㅤPATROL}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> is Marshall the Firepup .ᐟ.ᐟ
+
+<!--PETSCOP-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PETSCOP}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/garunan">garunan</a> is Paul Leskowitz .ᐟ.ᐟ
 
 <!-- PIZZA GAME BETA-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PIZZA  ㅤGAME  ㅤBETA}$
@@ -240,6 +295,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 
 <!--ROBLOX-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ROBLOX}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/GET-HAXX3D">GET-HAXXED</a> is 007n7 .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/UNLEASH-NOLI">UNLEASH-NOLI</a> is Noli .ᐟ.ᐟ
 
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SAIKI  ㅤK}$
@@ -271,6 +328,12 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SPOOKY  ㅤMONTH}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">NocturnalWhisper</a> is Skid's Dad .ᐟ.ᐟ
 
+<!--SUPERNATURAL-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SUPERNATURAL}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/angeldearest">angeldearest</a> is Castiel Novak .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/deanwnchstr">deanwnchstr</a> is Dean Winchester .ᐟ.ᐟ
+
 <!-- TMNT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TEENAGE  ㅤMUTANT  ㅤNINJA  ㅤTURTLES}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/disorderlyfashion">disorderlyfashion</a> is Raphael .ᐟ.ᐟ
@@ -288,6 +351,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">Noctur
  <!-- UMAMUSUME-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{UMAMUSUME}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/alicornsmokin">alicornsmokin</a> is Tokai Teio .ᐟ.ᐟ
+ <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/antoneIIi">antoneIIi</a> is Meisho Doro .ᐟ.ᐟ
 
 <!-- UUSMP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{UNSTABLE ㅤUNIVERSE ㅤSMP}$
@@ -296,3 +361,12 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/themacewielder">themacew
 <!--WAAPP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{WORK  ㅤAT  ㅤA  ㅤPIZZA  ㅤPLACE}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/flowersan02">flowersan02</a> is Elliot .ᐟ.ᐟ
+
+<!--ZZZ-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ZENLESS  ㅤZONE  ㅤZERO}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/scythe-phightingl0ver">phightingl0ver</a> is Nekomiya Mana .ᐟ.ᐟ
+
+<!--ZERO REMAKE-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ZENO:  ㅤREMAKE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/tsuginokuroharu">tsuginokuroharu</a> is Tsugino Haru .ᐟ.ᐟ
+
