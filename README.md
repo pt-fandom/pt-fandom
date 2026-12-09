@@ -212,8 +212,6 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NARCISSISTICPERSONALITYD
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kiwiconiccc">kiwiconiccc</a> is Jean Pierre Polnareff .ᐟ.ᐟ
 
 <!--KEVIN SPENCER-->
-## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KEVIN  ㅤSPENCER}$
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TimothyMcNaughton">TimothyMcNaughton</a> is Timothy McNaughton .ᐟ.ᐟ
 
 <!-- KINGDOM HEARTS-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KINGDOM  ㅤHEARTS}$
