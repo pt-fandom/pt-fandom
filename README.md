@@ -106,6 +106,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/moe-est">moe-est</a> is 
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MrNovalite">MrNovalite</a> is Astro Novalite .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sanguinesilence">sanguinesilence</a> is Blot .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Sproutkin">Sproutkin</a> is Sprout .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/stinkyrustyfork">stinkyrustyfork</a> is Shrimpo The Shrimp .ᐟ.ᐟ
@@ -161,6 +163,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Crazybloxer">Crazybloxer
 
 <!-- FORSAKEN-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORSAKEN}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Aspenolia">Aspenolia</a> is Azurewrath .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/D3V0TION">D3V0TION</a> is Two Time .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Jeverus">Jeverus</a> is Slasher .ᐟ.ᐟ
@@ -175,6 +179,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .
 
 <!-- GENSHIN IMPACT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{GENSHIN  ㅤIMPACT}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/KUJOHS">KUJOHS</a> is Sandrone .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/scythe-phightingl0ver">scythe-phightingl0ver</a> is Sangonomiya Kokomi .ᐟ.ᐟ
 <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Xingqiukisser">Xingqiukisser</a> is Xingqiu .ᐟ.ᐟ
@@ -183,12 +189,20 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/xxleoloserxx">xxleoloser
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zandiik">zandiik</a> is Dotorre .ᐟ.ᐟ
 
+<!-- HILDA-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HILDA}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/livingforest">livingforest</a> is Hilda .ᐟ.ᐟ
+
 <!-- HOMESTUCK-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HOMESTUCK}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/L0nleyOperator">L0nelyOperator</a> is John Egbert .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/livingforest">livingforest</a> is Jade Harley .ᐟ.ᐟ
 
 <!--JJBA-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{JOJO'S  ㅤBIZARRE  ㅤADVENTURE}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/KUJOHS">KUJOHS</a> is Jolynecujoh .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NARCISSISTICPERSONALITYDISORDER">NARCISSISTICPERSONALITYDISORDER</a> is Diego  Brando .ᐟ.ᐟ
 <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kiwiconiccc">kiwiconiccc</a> is Jean Pierre Polnareff .ᐟ.ᐟ
@@ -228,6 +242,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CloveredFields">CloveredFields</a> is Directorfies .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Gatita-here">Gatita-here</a> is GroxMC .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/heartfall">heartfall</a> is SmallishBeans .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/panacealove">panacealove</a> is Parrotx2 .ᐟ.ᐟ
 <br>
@@ -299,6 +315,15 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/UNLEASH-NOLI">UNLEASH-NOLI</a> is Noli .ᐟ.ᐟ
 
+<!--ROBLOX ARG-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ROBLOX  ㅤARG}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD">DYNAMIC-OPERATIVE-MOTHERBOARD</a> is itzskeetxd662 .ᐟ.ᐟ
+
+<!--RWBY-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RWBY}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/silvereyedwarrior">silvereyeswarrior</a> is Ruby Rose .ᐟ.ᐟ
+
+<!--SAIKI-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SAIKI  ㅤK}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kiwiconiccc">kiwiconiccc</a> is Saiki Kusuo .ᐟ.ᐟ
 
@@ -334,6 +359,14 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">Noctur
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/deanwnchstr">deanwnchstr</a> is Dean Winchester .ᐟ.ᐟ
 
+<!-- TF2-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TEAM  ㅤFORTRESS  ㅤ2}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/maggotingg">maggotingg</a> is Scout .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SwansSorrow">SwansSorrow</a> is Christian Brutal Sniper .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/T0R4X">T0R4X</a> is Medic .ᐟ.ᐟ
+
 <!-- TMNT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TEENAGE  ㅤMUTANT  ㅤNINJA  ㅤTURTLES}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/disorderlyfashion">disorderlyfashion</a> is Raphael .ᐟ.ᐟ
@@ -348,6 +381,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">Noctur
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤSUMMER  ㅤHIKARU  ㅤDIED}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Vivsiex">Vivsiex</a> is Hikaru .ᐟ.ᐟ
 
+ <!-- TOUHOU-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TOUHOU  ㅤPROJECT}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/forgedshadows">forgedshadows</a> is Rumia .ᐟ.ᐟ
+ 
  <!-- UMAMUSUME-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{UMAMUSUME}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/alicornsmokin">alicornsmokin</a> is Tokai Teio .ᐟ.ᐟ
@@ -369,4 +406,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/scythe-phightingl0ver">p
 <!--ZERO REMAKE-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ZENO:  ㅤREMAKE}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/tsuginokuroharu">tsuginokuroharu</a> is Tsugino Haru .ᐟ.ᐟ
+
+<!--ZIPPED UP-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ZIPPED  ㅤUP}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD">DYNAMIC-OPERATIVE-MOTHERBOARD</a> is D.O.M .ᐟ.ᐟ
 
