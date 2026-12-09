@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-<img src="https://hits.sh/github.com/pt-fandom.svg?style=flat-square&label=VISITORS&color=FFFFFF&labelColor=B7786B">     
+<img src="https://hits.sh/github.com/pt-fandom.svg?style=flat-square&label=RACCOONS&color=FFFFFF&labelColor=B7786B">     
   <br>
   <br>
  ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
