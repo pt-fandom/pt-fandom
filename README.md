@@ -150,6 +150,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fourthdoctor">fourthdoct
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{EPIC  ㅤTHE  ㅤMUSICAL}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Circe .ᐟ.ᐟ
 
+<!--FOHGTH CLUB-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FIGHT ㅤCLUB}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilation</a> is Tyler Durden .ᐟ.ᐟ
+
 <!--F1-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORMULA ㅤ1}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/albonalmond">albonaalmond</a> is Alex Albon .ᐟ.ᐟ
@@ -294,6 +298,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 <!--POKEMON-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{POKEMON}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cashreggister">cashreggister</a> is Goomy .ᐟ.ᐟ
+
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PROJECT  ㅤHAIL  ㅤMARY}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilation</a> is Ryland Grace .ᐟ.ᐟ
 
 <!--QSMP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{QSMP}$
