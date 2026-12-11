@@ -63,8 +63,17 @@ $${\color{#C2A3A3} 𝗪𝗵𝗮𝘁 ㅤㅤ𝗮𝗿𝗲 ㅤㅤ𝘁𝗵𝗲ㅤㅤ 
     <br>
     3. Your account username is centered around the character you choose to nominate yourself.
     <br>
-    As long as your profile has all these requirements then there is no risk of being replaced.
+    𝘈𝘴 𝘭𝘰𝘯𝘨 𝘢𝘴 𝘺𝘰𝘶𝘳 𝘱𝘳𝘰𝘧𝘪𝘭𝘦 𝘩𝘢𝘴 𝘢𝘭𝘭 𝘵𝘩𝘦𝘴𝘦 𝘳𝘦𝘲𝘶𝘪𝘳𝘦𝘮𝘦𝘯𝘵𝘴 𝘵𝘩𝘦𝘯 𝘵𝘩𝘦𝘳𝘦 𝘪𝘴 𝘯𝘰 𝘳𝘪𝘴𝘬 𝘰𝘧 𝘣𝘦𝘪𝘯𝘨 𝘳𝘦𝘱𝘭𝘢𝘤𝘦𝘥.
     <br>
+    <br>
+    $${\color{#C2A3A3} 𝗖𝗮𝗻 ㅤ 𝗜 ㅤ 𝗻𝗼𝗺𝗶𝗻𝗮𝘁𝗲 ㅤ 𝗺𝘆𝘀𝗲𝗹𝗳 ㅤ 𝗮𝗴𝗮𝗶𝗻 ㅤ 𝗮𝗳𝘁𝗲𝗿 ㅤ 𝗯𝗲𝗶𝗻𝗴 ㅤ 𝗿𝗲𝗽𝗹𝗮𝗰𝗲𝗱? }$$
+    <br>
+    Yes, if you have improved your GitHub profile and thinks that you have a chance of reclaiming your spot again then you can try again. It's not confirmed if you will be accepted however.
+    <br>
+    <br>
+    $${\color{#C2A3A3} 𝗪𝗵𝘆 ㅤ 𝗶𝘀𝗻'𝘁 ㅤ 𝗺𝘆 ㅤ 𝗺𝗲𝘀𝘀𝗮𝗴𝗲 ㅤ 𝘀𝗵𝗼𝘄𝗶𝗻𝗴 ㅤ 𝗼𝗻 ㅤ 𝘁𝗵𝗲 ㅤ 𝗔𝗧𝗔𝗯𝗼𝗼𝗸? }$$
+    <br>
+    All messages are hidden until we approve of said message. Only interesting or question messages will be displayed for all to see. Thank you <3.
     <br>
   </div>
   </details>
