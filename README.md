@@ -390,6 +390,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/applemorph">applemorph</
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ONE  ㅤPIECE}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devourxchan">devourxchan</a> is Ace .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/f1refist">f1refist</a> is Zoro .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/HXTERICRANZZ">HXTERICRANZZ</a> is Luffy .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Stagfs">Stagfs</a> is Eustass Kidd .ᐟ.ᐟ
