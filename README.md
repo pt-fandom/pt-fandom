@@ -50,9 +50,14 @@ $${\color{#C2A3A3} 𝗪𝗵𝘆 ㅤㅤ𝘄𝗮𝘀 ㅤㅤ𝗜 ㅤㅤ𝗻𝗼𝘁
     Second, we may have found something that might have deemed problematic on your account. To know more about what could categorised as problematic, refer to <a href="https://ptfandom.straw.page">our StrawPage</a> .
     <br>
     <br>
+$${\color{#C2A3A3} 𝗖𝗮𝗻 ㅤ 𝗜 ㅤ 𝗻𝗼𝗺𝗶𝗻𝗮𝘁𝗲 ㅤ 𝗺𝘆𝘀𝗲𝗹𝗳 ㅤ 𝗮𝘀 ㅤ 𝗮𝗻 ㅤ 𝗮𝗹𝗿𝗲𝗮𝗱𝘆 ㅤ 𝘁𝗮𝗸𝗲𝗻 ㅤ 𝗰𝗵𝗮𝗿𝗮𝗰𝘁𝗲𝗿? }$$
+    <br>
+    Yes! You can try nominating yourself as a character that's already taken and we will be the judge if your GitHub profile is more high effort compared to the current title holder.
+    <br>
+    <br>
 $${\color{#C2A3A3} 𝗪𝗵𝘆ㅤㅤ 𝗵𝗮𝘃𝗲ㅤㅤ𝗜 ㅤㅤ𝗯𝗲𝗲𝗻 ㅤㅤ𝗿𝗲𝗽𝗹𝗮𝗰𝗲𝗱? }$$
     <br>
-    We may have been requested by someone who had a nicer GitHub profile than you. Yes, there is a risk of being replaced if we decided that there is someone who's more worthy of your title. We may follow the "first come, first serve" rule but we also want to prioritise users who we think is more deserving of the spot. Effort is a very important thing on this account and we love to see users using their talent in more creative ways. 
+    We may have been requested by someone who had a nicer GitHub profile than you. Yes, there is a risk of being replaced if we decided that there is someone who's more worthy of your title. Lazy GitHub profiles are temporary and has a high possibility of being replaced. We may follow the "first come, first serve" rule but we also want to prioritise users who we think is more deserving of the spot. Effort is a very important thing on this account and we love to see users using their talent in more creative ways. 
         <br>
     <br>
 $${\color{#C2A3A3} 𝗪𝗵𝗮𝘁 ㅤㅤ𝗮𝗿𝗲 ㅤㅤ𝘁𝗵𝗲ㅤㅤ 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗮𝘀 ㅤㅤ𝗼𝗳 ㅤㅤ𝗯𝗲𝗶𝗻𝗴 ㅤㅤ𝗮𝗰𝗰𝗲𝗽𝘁𝗲𝗱? }$$
@@ -126,6 +131,10 @@ $${\color{#62809b} Specify  ㅤwhich   ㅤcategory   ㅤ/   ㅤSMP  ㅤyou'd   �
 </div>
 <br>
 
+<!--ACE ATTORNEY-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ACE  ㅤATTORNEY}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Stagfs">Stagfs</a> is Ema Skye .ᐟ.ᐟ
+
 <!--BFDI-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{BATTLE  ㅤFOR  ㅤDREAM  ㅤISLAND}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sweetdovey">sweetdovey</a> is One .ᐟ.ᐟ
@@ -190,6 +199,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/JAWS0DEATH">JAWS0DEATH</
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sketchyremorse">sketchyremorse</a> is Stephanie Brown .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/softtoyshark">softtoyshark</a> is Duke Thomas .ᐟ.ᐟ
+
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/timstalkerdrake">timstalkerdrake</a> is Tim Drake .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/waynesheir">waynesheir</a> is Damian Wayne .ᐟ.ᐟ
@@ -212,6 +223,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/star-employee">star-empl
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DOCTOR  ㅤWHO}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fourthdoctor">fourthdoctor</a> is The Doctor .ᐟ.ᐟ
 
+<!--DRAGON BALL-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DRAGON  ㅤBALL}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/HXTERICRANZZ">HXTERICRANZZ</a> is Goku .ᐟ.ᐟ
+
 <!--ETM-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{EPIC  ㅤTHE  ㅤMUSICAL}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Circe .ᐟ.ᐟ
@@ -224,16 +239,16 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilati
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FIVE ㅤNIGHTS ㅤAT ㅤFREDDY'S}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teamsIeep">ann1hilation</a> is Elizabeth Afton .ᐟ.ᐟ
 
+
+<!--FLOOD ESCAPE-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FLOOD  ㅤESCAPE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Crazybloxer">Crazybloxer</a> is Crazyblox .ᐟ.ᐟ
+
 <!--F1-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORMULA ㅤ1}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/albonalmond">albonaalmond</a> is Alex Albon .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/antoneIIi">antoneIIi</a> is Oscar Piastri .ᐟ.ᐟ
-
-
-<!--FLOOD ESCAPE-->
- ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FLOOD  ㅤESCAPE}$
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Crazybloxer">Crazybloxer</a> is Crazyblox .ᐟ.ᐟ
 
 <!-- FORSAKEN-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORSAKEN}$
@@ -275,6 +290,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/livingforest">livingfore
 
 <!--JJBA-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{JOJO'S  ㅤBIZARRE  ㅤADVENTURE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devourxchan">devourxchan</a> is Abbachio .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/KUJOHS">KUJOHS</a> is Jolynecujoh .ᐟ.ᐟ
  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NARCISSISTICPERSONALITYDISORDER">NARCISSISTICPERSONALITYDISORDER</a> is Diego  Brando .ᐟ.ᐟ
@@ -350,6 +367,14 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teamsIeep">teamsIeep</a>
 <!--NSO-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{NEEDY  ㅤSTREAMER  ㅤOVERLOAD}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kaangeI">kaangeI</a> is K-angel .ᐟ.ᐟ
+
+<!--OP-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ONE  ㅤPIECE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devourxchan">devourxchan</a> is Ace .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/HXTERICRANZZ">HXTERICRANZZ</a> is Luffy .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Stagfs">Stagfs</a> is Eustass Kidd .ᐟ.ᐟ
 
 <!-- OUR SUNNY DAYS-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{OUR  ㅤSUNNY  ㅤDAYS}$
