@@ -165,8 +165,6 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cherishedblanket">cheris
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CosmoThePastryy">CosmoThePastryy</a> is Cosmo The Pastry .ᐟ.ᐟ
 <br>
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Dandyzworldyuri">Dandyzworldyuri</a> is Dioda .ᐟ.ᐟ
-<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devanreedirl">devanreedirl</a> is Devan Reed .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/glistenzy">glistenzy</a> is Glisten .ᐟ.ᐟ 🐰
