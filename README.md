@@ -92,6 +92,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ASTROSLAMENT">ASTROSLAME
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/celebratorycandies">celebratorycandies</a> is Yatta .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cherishedblanket">cherishedblanket</a> is Waxwell .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CosmoThePastryy">CosmoThePastryy</a> is Cosmo The Pastry .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Dandyzworldyuri">Dandyzworldyuri</a> is Dioda .ᐟ.ᐟ
@@ -114,7 +116,7 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/stinkyrustyfork">stinkyr
 
 <!--DANGANRONPA-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DANGANRONPA}$
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Toko Fukuawa .ᐟ.ᐟ
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Celestia Ludenberg .ᐟ.ᐟ
 
 <!--DC-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DC}$
@@ -131,6 +133,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sketchyremorse">sketchyr
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/timstalkerdrake">timstalkerdrake</a> is Tim Drake .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/waynesheir">waynesheir</a> is Damian Wayne .ᐟ.ᐟ
+
+<!--DBD-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DEAD  ㅤBY  ㅤDAYLIGHT}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Enveiled">Enveiled</a> is Ghostface (Danny Johnson) .ᐟ.ᐟ
 
 <!--DOD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DIE  ㅤOF  ㅤDEATH}$
@@ -153,6 +159,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> i
 <!--FOHGTH CLUB-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FIGHT ㅤCLUB}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilation</a> is Tyler Durden .ᐟ.ᐟ
+
+<!--FNAF-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FIVE ㅤNIGHTS ㅤAT ㅤFREDDY'S}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teamsIeep">ann1hilation</a> is Elizabeth Afton .ᐟ.ᐟ
 
 <!--F1-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORMULA ㅤ1}$
@@ -236,6 +246,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/man0fMetal">man0fMetal</a> is Tony Stark .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SOILMENT">SOILMENT</a> is Wanda Maximoff .ᐟ.ᐟ
+<br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Trickzterrr">Trickzterrr</a> is Ultron .ᐟ.ᐟ
 
 <!-- MCYT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MCYT}$
@@ -250,6 +262,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/heartfall">heartfall</a>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/panacealove">panacealove</a> is Parrotx2 .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pupmikaw">pupmikaw</a> is JamatoP .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sa9arata">sa9arata</a> is Saparata .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sp2ke">sp2ke</a> is Spoke .ᐟ.ᐟ
 <br>
@@ -322,7 +336,7 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilati
 
 <!--ROBLOX ARG-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ROBLOX  ㅤARG}$
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD">DYNAMIC-OPERATIVE-MOTHERBOARD</a> is itzskeetxd662 .ᐟ.ᐟ
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD">DYNAMIC-OPERATIVE-MOTHERBOARD</a> is Itzskeetxd662 .ᐟ.ᐟ
 
 <!--RWBY-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RWBY}$
@@ -357,6 +371,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHER
 <!-- SPOOKY MONTH-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SPOOKY  ㅤMONTH}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">NocturnalWhisper</a> is Skid's Dad .ᐟ.ᐟ
+
+<!--STAR TREK-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{STAR  ㅤTREK}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TheLongLongHoliday">TheLongLongHoliday</a> is Lt. Commander Data .ᐟ.ᐟ
 
 <!--SUPERNATURAL-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SUPERNATURAL}$
@@ -403,6 +421,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/themacewielder">themacew
 <!--WAAPP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{WORK  ㅤAT  ㅤA  ㅤPIZZA  ㅤPLACE}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/flowersan02">flowersan02</a> is Elliot .ᐟ.ᐟ
+
+<!--YUGIOH-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{YU-GI-OH}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/yubelsrevenge">yubelsrevenge</a> is Judai Yuki .ᐟ.ᐟ
 
 <!--ZZZ-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ZENLESS  ㅤZONE  ㅤZERO}$
