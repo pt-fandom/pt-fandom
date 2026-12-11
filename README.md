@@ -39,26 +39,30 @@ ${{\color{#d63062}\small{\textsf{To avoid spam: We will only accept GitHub users
      <summary>$\color{#62809b}{\textsf{ㅤㅤㅤㅤㅤ FAQsㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
     <br>
   <div align="left">
-$${\color{#C2A3A3} 𝗪𝗵𝗲𝗻 𝘄𝗶𝗹𝗹 𝘁𝗵𝗶𝘀 𝗯𝗲 𝘂𝗽𝗱𝗮𝘁𝗲𝗱? }$$
+$${\color{#C2A3A3} 𝗪𝗵𝗲𝗻ㅤㅤ 𝘄𝗶𝗹𝗹 ㅤㅤ𝘁𝗵𝗶𝘀 ㅤㅤ𝗯𝗲 ㅤㅤ𝘂𝗽𝗱𝗮𝘁𝗲𝗱? }$$
     <br>
     We will update this account almost every day. The latest we'll hold off updates would be 2 days. If it has been at least a week and you can't find your account then that means your profile didn't reach our standards and was rejected.
     <br>
     <br>
-$${\color{#C2A3A3} 𝗪𝗵𝘆 𝘄𝗮𝘀 𝗜 𝗻𝗼𝘁 𝗮𝗰𝗰𝗲𝗽𝘁𝗲𝗱? }$$
+$${\color{#C2A3A3} 𝗪𝗵𝘆 ㅤㅤ𝘄𝗮𝘀 ㅤㅤ𝗜 ㅤㅤ𝗻𝗼𝘁 ㅤㅤ𝗮𝗰𝗰𝗲𝗽𝘁𝗲𝗱? }$$
     <br>
     There a few reasons for this; firstly, we didn't think your profile was high effort enough. We WILL be judging every account on their effort and attractiveness. The prettier your GitHub profile, the more likely you will be accepted. Lazy GitHub profiles will have a risk of being ignored.
     Second, we may have found something that might have deemed problematic on your account. To know more about what could categorised as problematic, refer to <a href="https://ptfandom.straw.page">our StrawPage</a> .
     <br>
     <br>
-$${\color{#C2A3A3} 𝗪𝗵𝘆 𝗵𝗮𝘃𝗲 𝗜 𝗯𝗲𝗲𝗻 𝗿𝗲𝗽𝗹𝗮𝗰𝗲𝗱? }$$
+$${\color{#C2A3A3} 𝗪𝗵𝘆ㅤㅤ 𝗵𝗮𝘃𝗲ㅤㅤ𝗜 ㅤㅤ𝗯𝗲𝗲𝗻 ㅤㅤ𝗿𝗲𝗽𝗹𝗮𝗰𝗲𝗱? }$$
     <br>
     We may have been requested by someone who had a nicer GitHub profile than you. Yes, there is a risk of being replaced if we decided that there is someone who's more worthy of your title. We may follow the "first come, first serve" rule but we also want to prioritise users who we think is more deserving of the spot. Effort is a very important thing on this account and we love to see users using their talent in more creative ways. 
         <br>
     <br>
-$${\color{#C2A3A3} 𝗪𝗵𝗮𝘁 𝗮𝗿𝗲 𝘁𝗵𝗲 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗮𝘀 𝗼𝗳 𝗯𝗲𝗶𝗻𝗴 𝗮𝗰𝗰𝗲𝗽𝘁𝗲𝗱? }$$
+$${\color{#C2A3A3} 𝗪𝗵𝗮𝘁 ㅤㅤ𝗮𝗿𝗲 ㅤㅤ𝘁𝗵𝗲ㅤㅤ 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗮𝘀 ㅤㅤ𝗼𝗳 ㅤㅤ𝗯𝗲𝗶𝗻𝗴 ㅤㅤ𝗮𝗰𝗰𝗲𝗽𝘁𝗲𝗱? }$$
+    <br>
     1. Your account is high effort and themed.
+    <br>
     2. Your account is centered around the character you choose to nominate yourself.
+    <br>
     3. Your account username is centered around the character you choose to nominate yourself.
+    <br>
     As long as your profile has all these requirements then there is no risk of being replaced.
     <br>
     <br>
