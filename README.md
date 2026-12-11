@@ -382,6 +382,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teamsIeep">teamsIeep</a>
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{NEEDY  ㅤSTREAMER  ㅤOVERLOAD}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kaangeI">kaangeI</a> is K-angel .ᐟ.ᐟ
 
+<!--ORV-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{OMNISCIENT  ㅤREADER'S  ㅤVIEWPOINT}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/applemorph">applemorph</a> is Kim Dokja .ᐟ.ᐟ
+
 <!--OP-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ONE  ㅤPIECE}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devourxchan">devourxchan</a> is Ace .ᐟ.ᐟ
