@@ -133,6 +133,8 @@ $${\color{#62809b} Specify  ㅤwhich   ㅤcategory   ㅤ/   ㅤSMP  ㅤyou'd   �
 
 <!--ACE ATTORNEY-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ACE  ㅤATTORNEY}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/recyclingcup">recyclingpup</a> is Matt Engarde .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Stagfs">Stagfs</a> is Ema Skye .ᐟ.ᐟ
 
 <!--BFDI-->
@@ -482,6 +484,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TheLongLongHoliday">TheL
 <!-- TELETUBBY-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TELETUBBIES}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/headlessdipsy">headlessdipsy</a> is Dipsy .ᐟ.ᐟ
+
+<!--BEATLES-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤBEATLES}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pawslennon">pawslennon</a> is John Lennon .ᐟ.ᐟ
  
  <!-- TSHD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤSUMMER  ㅤHIKARU  ㅤDIED}$
