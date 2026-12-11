@@ -75,6 +75,11 @@ $${\color{#C2A3A3} 𝗪𝗵𝗮𝘁 ㅤㅤ𝗮𝗿𝗲 ㅤㅤ𝘁𝗵𝗲ㅤㅤ 
     <br>
     All messages are hidden until we approve of said message. Only interesting or question messages will be displayed for all to see. Thank you <3.
     <br>
+      <br>
+    $${\color{#C2A3A3} 𝗛𝗼𝘄 ㅤ 𝗺𝗮𝗻𝘆 ㅤ 𝗰𝗵𝗮𝗿𝗮𝗰𝘁𝗲𝗿𝘀 ㅤ 𝗰𝗮𝗻 ㅤ 𝗜 ㅤ 𝗻𝗼𝗺𝗶𝗻𝗮𝘁𝗲 𝗳𝗼𝗿? }$$
+    <br>
+    One account is allowed two characters maximum but they must be from different fandoms. Alt accounts are allowed as long as you don't request like 5 of them. I know how much you people love making alt accounts.
+      
   </div>
   </details>
 </div>
