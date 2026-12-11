@@ -84,6 +84,7 @@ $${\color{#C2A3A3} 𝗪𝗵𝗮𝘁 ㅤㅤ𝗮𝗿𝗲 ㅤㅤ𝘁𝗵𝗲ㅤㅤ 
     $${\color{#C2A3A3} 𝗔𝗿𝗲 ㅤ 𝘆𝗼𝘂 ㅤ 𝗥𝗮𝗰𝗰𝗼𝗼𝗻 ㅤ 𝗖𝗮𝗿𝘁𝗺𝗮𝗻 ㅤ 𝗳𝗿𝗼𝗺 ㅤ 𝗦𝗼𝘂𝘁𝗵 ㅤ 𝗣𝗮𝗿𝗸? }$$
     <br>
     Yes, I am! Aren't I kyuuuttee??
+    <img src="https://github.com/user-attachments/assets/033e4b9b-51a8-4448-bacb-aa7aab9b5dc9" width="10%" />
       
   </div>
   </details>
