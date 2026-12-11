@@ -141,6 +141,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Stagfs">Stagfs</a> is Em
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{BATTLE  ㅤFOR  ㅤDREAM  ㅤISLAND}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sweetdovey">sweetdovey</a> is One .ᐟ.ᐟ
 
+<!--BS-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{BRAWL  ㅤSTARS}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/LAWRlE">LAWRIE</a> is Lawrie .ᐟ.ᐟ
+
 <!--BSD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{BUNGO  ㅤSTRAY  ㅤDOGS}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/08clipse">08clipse</a> is Osamu Dazai .ᐟ.ᐟ
@@ -186,6 +190,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/stinkyrustyfork">stinkyr
 <!--DANGANRONPA-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DANGANRONPA}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Celestia Ludenberg .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kawaiipuppymalcolm">kawaiipuppymalcolm</a> is Kazuichi Soda .ᐟ.ᐟ
 
 <!--DC-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DC}$
@@ -308,6 +314,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/farronhart">farronhart</
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LIMBUS  ㅤCOMPANY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/THE-DREAMENDING">DREAMENDING</a> is Sancho .ᐟ.ᐟ
 
+<!--LOBOTOMY CORP-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LOBOTOMY  ㅤCORPORATION}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/lcorp-wingfounder">lcorp-wingfounder</a> is Ayin .ᐟ.ᐟ
+
 <!--Loomian Legacy-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LOOMIAN  ㅤLEGACY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/dr-vanta">dr-vanta</a> is Dr. Vanta .ᐟ.ᐟ
@@ -325,6 +335,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SOILMENT">SOILMENT</a> is Wanda Maximoff .ᐟ.ᐟ
 <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Trickzterrr">Trickzterrr</a> is Ultron .ᐟ.ᐟ
+
+<!--MAY MADNESS 2012-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MAY  ㅤMADNESS  ㅤ2012}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ChanceInMyBed">ChanceInMyBed</a> is ITrapped .ᐟ.ᐟ
 
 <!-- MCYT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MCYT}$
@@ -413,6 +427,12 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilati
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RESIDENT  ㅤEVIL}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/nexxiro">nexxiro</a> is Bryan Hodukavich .ᐟ.ᐟ
 
+<!--REVERSE 1999-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{REVERSE  ㅤ1999}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/greggingit">greggingit</a> is Adler Hofmann .ᐟ.ᐟ
+ <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/lcorp-wingfounder">lcorp-wingfounder</a> is Ulrich .ᐟ.ᐟ
+
 <!--ROBLOX-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{ROBLOX}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/GET-HAXX3D">GET-HAXXED</a> is 007n7 .ᐟ.ᐟ
@@ -494,6 +514,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TheLongLongHoliday">TheL
  <!-- TSHD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤSUMMER  ㅤHIKARU  ㅤDIED}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Vivsiex">Vivsiex</a> is Hikaru .ᐟ.ᐟ
+
+ <!-- TOKYO REVENGERS-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TOKYO  ㅤREVENGERS}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ceekom">ceekom</a> is Hanagaki Takemichi .ᐟ.ᐟ
 
  <!-- TOUHOU-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TOUHOU  ㅤPROJECT}$
