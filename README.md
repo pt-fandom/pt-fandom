@@ -76,9 +76,14 @@ $${\color{#C2A3A3} 𝗪𝗵𝗮𝘁 ㅤㅤ𝗮𝗿𝗲 ㅤㅤ𝘁𝗵𝗲ㅤㅤ 
     All messages are hidden until we approve of said message. Only interesting or question messages will be displayed for all to see. Thank you <3.
     <br>
       <br>
-    $${\color{#C2A3A3} 𝗛𝗼𝘄 ㅤ 𝗺𝗮𝗻𝘆 ㅤ 𝗰𝗵𝗮𝗿𝗮𝗰𝘁𝗲𝗿𝘀 ㅤ 𝗰𝗮𝗻 ㅤ 𝗜 ㅤ 𝗻𝗼𝗺𝗶𝗻𝗮𝘁𝗲 𝗳𝗼𝗿? }$$
+    $${\color{#C2A3A3} 𝗛𝗼𝘄 ㅤ 𝗺𝗮𝗻𝘆 ㅤ 𝗰𝗵𝗮𝗿𝗮𝗰𝘁𝗲𝗿𝘀 ㅤ 𝗰𝗮𝗻 ㅤ 𝗜 ㅤ 𝗻𝗼𝗺𝗶𝗻𝗮𝘁𝗲 ㅤ 𝗳𝗼𝗿? }$$
     <br>
     One account is allowed two characters maximum but they must be from different fandoms. Alt accounts are allowed as long as you don't request like 5 of them. I know how much you people love making alt accounts.
+    <br>
+    <br>
+    $${\color{#C2A3A3} 𝗔𝗿𝗲 ㅤ 𝘆𝗼𝘂 ㅤ 𝗥𝗮𝗰𝗰𝗼𝗼𝗻 ㅤ 𝗖𝗮𝗿𝘁𝗺𝗮𝗻 ㅤ 𝗳𝗿𝗼𝗺 ㅤ 𝗦𝗼𝘂𝘁𝗵 ㅤ 𝗣𝗮𝗿𝗸? }$$
+    <br>
+    Yes, I am! Aren't I kyuuuttee??
       
   </div>
   </details>
