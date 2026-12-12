@@ -302,13 +302,17 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devourxchan">devourxchan
  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NARCISSISTICPERSONALITYDISORDER">NARCISSISTICPERSONALITYDISORDER</a> is Diego  Brando .ᐟ.ᐟ
 <br>
- $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kiwiconiccc">kiwiconiccc</a> is Jean Pierre Polnareff .ᐟ.ᐟ
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/siIverchariot">siLverchariot</a> is Jean Pierre Polnareff .ᐟ.ᐟ
 
 <!--KEVIN SPENCER-->
 
 <!-- KINGDOM HEARTS-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KINGDOM  ㅤHEARTS}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/farronhart">farronhart</a> is Riku .ᐟ.ᐟ
+
+<!-- LALALOOPSY-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LALALOOPSY}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/siIenthiII">siIenthiII</a> is Jewel Sparkles .ᐟ.ᐟ
 
 <!--LC-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LIMBUS  ㅤCOMPANY}$
@@ -456,6 +460,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHER
 <!--SAIKI-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SAIKI  ㅤK}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kiwiconiccc">kiwiconiccc</a> is Saiki Kusuo .ᐟ.ᐟ
+
+ <!-- SHOPKIN-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SHOPKINS}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/evilmaxswiltedrose">evilmaxswiltedrose</a> is Cheeky chocolate .ᐟ.ᐟ
 
  <!-- SHOVERLWARSE BRAIN GAME-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SHOVELWARE  ㅤBRAIN  ㅤGAME}$
