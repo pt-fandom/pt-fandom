@@ -148,6 +148,12 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/LAWRlE">LAWRIE</a> is La
 <!--BSD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{BUNGO  ㅤSTRAY  ㅤDOGS}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/08clipse">08clipse</a> is Osamu Dazai .ᐟ.ᐟ
+<br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/UnluckiestGamble">UnluckiestGamble</a> is Nikolai Gogol .ᐟ.ᐟ
+
+<!--chiikawa-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{CHIIKAWA}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/andreslopper">andreslopper</a> is Shisa .ᐟ.ᐟ
 
 <!--CH-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{COUNTRYHUMANS}$
@@ -260,6 +266,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/antoneIIi">antoneIIi</a>
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORSAKEN}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Aspenolia">Aspenolia</a> is Azurewrath .ᐟ.ᐟ
  <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/casinosdebt">casinosdebt</a> is Lance .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/D3V0TION">D3V0TION</a> is Two Time .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Jeverus">Jeverus</a> is Slasher .ᐟ.ᐟ
@@ -345,6 +353,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</
 <!--MAY MADNESS 2012-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MAY  ㅤMADNESS  ㅤ2012}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ChanceInMyBed">ChanceInMyBed</a> is ITrapped .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/UnluckiestGamble">UnluckiestGamble</a> is Caleb244 .ᐟ.ᐟ
 
 <!-- MCYT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MCYT}$
@@ -373,6 +383,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/wifiesh">wifiesh</a> is 
 <!--MC ARG-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MINECRAFT  ㅤARG}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Kane204">Kane204</a> is Kane204 .ᐟ.ᐟ
+
+<!--MCSM-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MINECRAFT:  ㅤSTORY  ㅤMODE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/orderofthepig">orderofthepig</a> is Jesse .ᐟ.ᐟ
 
 <!--MIRACULOUS-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MIRACULOUS  ㅤLADYBUG}$
@@ -425,6 +439,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PROJECT  ㅤHAIL  ㅤMARY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilation</a> is Ryland Grace .ᐟ.ᐟ
 
+<!--PROJECT SEKAI-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PROJECT  ㅤSEKAI}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/futurestarkasa">futurestarkasa</a> is Tsukasa Tenma .ᐟ.ᐟ
+
 <!--QSMP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{QSMP}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/rickgriimes">rickgriimes</a> is Cellbit .ᐟ.ᐟ
@@ -434,6 +452,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilati
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/blindidolworship">blindidolworship</a> is Wallter Brickstone .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MissingTextuer">MissingTextuer</a> is Fangsworth .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ScagsHusband">ScagsHusband</a> is Scag .ᐟ.ᐟ
+ 
 
 <!-- RE-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RESIDENT  ㅤEVIL}$
@@ -502,6 +523,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TheLongLongHoliday">TheL
 <!--SUPERNATURAL-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SUPERNATURAL}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/angeldearest">angeldearest</a> is Castiel Novak .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cowboymountain">cowboymountain</a> is Benny Lafitte .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/deanwnchstr">deanwnchstr</a> is Dean Winchester .ᐟ.ᐟ
 
