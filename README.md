@@ -268,6 +268,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SONNELLINOENTHUSIAST">SO
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theultimatekohamster">theultimatekohamster</a> is iTrapped .ᐟ.ᐟ
  <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/V0IDBURGERS">V0IDBURGERS</a> is 007n7 .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zackingaround">zackingaround</a> is Chance .ᐟ.ᐟ
  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .ᐟ.ᐟ
