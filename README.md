@@ -47,7 +47,8 @@ $${\color{#C2A3A3} 𝗪𝗵𝗲𝗻ㅤㅤ 𝘄𝗶𝗹𝗹 ㅤㅤ𝘁𝗵𝗶�
 $${\color{#C2A3A3} 𝗪𝗵𝘆 ㅤㅤ𝘄𝗮𝘀 ㅤㅤ𝗜 ㅤㅤ𝗻𝗼𝘁 ㅤㅤ𝗮𝗰𝗰𝗲𝗽𝘁𝗲𝗱? }$$
     <br>
     There a few reasons for this; firstly, we didn't think your profile was high effort enough. We WILL be judging every account on their effort and attractiveness. The prettier your GitHub profile, the more likely you will be accepted. Lazy GitHub profiles will have a risk of being ignored.
-    Second, we may have found something that might have deemed problematic on your account. To know more about what could categorised as problematic, refer to <a href="https://ptfandom.straw.page">our StrawPage</a> .
+    Second, we may have found something that might have deemed problematic on your account. To know more about what could categorised as problematic, refer to <a href="https://ptfandom.straw.page">our StrawPage</a> . 
+    Third, we couldn't find your profile. Maybe you had typed your user wrong so I advise you to recheck our ata as we will inform if we couldn't find your profile. Kindly resend a request with the right user if this had happened.
     <br>
     <br>
 $${\color{#C2A3A3} 𝗖𝗮𝗻 ㅤ 𝗜 ㅤ 𝗻𝗼𝗺𝗶𝗻𝗮𝘁𝗲 ㅤ 𝗺𝘆𝘀𝗲𝗹𝗳 ㅤ 𝗮𝘀 ㅤ 𝗮𝗻 ㅤ 𝗮𝗹𝗿𝗲𝗮𝗱𝘆 ㅤ 𝘁𝗮𝗸𝗲𝗻 ㅤ 𝗰𝗵𝗮𝗿𝗮𝗰𝘁𝗲𝗿? }$$
