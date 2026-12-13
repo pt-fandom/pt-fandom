@@ -144,6 +144,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sweetdovey">sweetdovey</
 
 <!--BS-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{BRAWL  ㅤSTARS}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/FEMTANYLX">FEMTANYLX</a> is Lola .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/LAWRlE">LAWRIE</a> is Lawrie .ᐟ.ᐟ
 
 <!--BSD-->
@@ -252,8 +254,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilati
 
 <!--FNAF-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FIVE ㅤNIGHTS ㅤAT ㅤFREDDY'S}$
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teamsIeep">ann1hilation</a> is Elizabeth Afton .ᐟ.ᐟ
-
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/FEMTANYLX">FEMTANYLX</a> is Lola .ᐟ.ᐟ
+ <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teamsIeep">teamsIeep</a> is Elizabeth Afton .ᐟ.ᐟ
 
 <!--FLOOD ESCAPE-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FLOOD  ㅤESCAPE}$
@@ -294,6 +297,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/KUJOHS">KUJOHS</a> is Sandrone .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/scythe-phightingl0ver">scythe-phightingl0ver</a> is Sangonomiya Kokomi .ᐟ.ᐟ
+<br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/shotgunsinners">shotgunsinners</a> is Kaeya .ᐟ.ᐟ
 <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Xingqiukisser">Xingqiukisser</a> is Xingqiu .ᐟ.ᐟ
  <br>
@@ -342,6 +347,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/lcorp-wingfounder">lcorp
 <!--Loomian Legacy-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LOOMIAN  ㅤLEGACY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/dr-vanta">dr-vanta</a> is Dr. Vanta .ᐟ.ᐟ
+
+<!--LOUDHOUSE-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LOUDHOUSE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teIemachus">teIemachus</a> is Lynn Loud Jr. .ᐟ.ᐟ
 
 <!--LOVE AND DEEPSPACE-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LOVE  ㅤAND  ㅤDEEPSPACE}$
@@ -433,6 +442,12 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MYBRIGHTESTST4R">MYBRIGH
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PAW  ㅤPATROL}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> is Marshall the Firepup .ᐟ.ᐟ
 
+<!--PERSONA 5-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PERSONA  ㅤ5}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/AMAMlYA">AMAMIYA</a> is Ren Amamiya .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/infoslov">infoslov</a> is Goro Akechi .ᐟ.ᐟ
+
 <!--PETSCOP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PETSCOP}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/garunan">garunan</a> is Paul Leskowitz .ᐟ.ᐟ
@@ -444,6 +459,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 <!--POKEMON-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{POKEMON}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cashreggister">cashreggister</a> is Goomy .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/naturalharmoniaa">naturalharmonicaa</a> is Natural Harmonia Gropius .ᐟ.ᐟ
+ 
 
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PROJECT  ㅤHAIL  ㅤMARY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilation</a> is Ryland Grace .ᐟ.ᐟ
@@ -456,6 +474,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/futurestarkasa">futurest
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{QSMP}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/rickgriimes">rickgriimes</a> is Cellbit .ᐟ.ᐟ
 
+<!--RANFREN-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RANFREN}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/GORGEOUSGIRLGENIUS">GORGEOUSGIRLGENIUS</a> is Nyon .ᐟ.ᐟ
+
 <!--REGRETEVATOR-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{REGRETEVATOR}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/blindidolworship">blindidolworship</a> is Wallter Brickstone .ᐟ.ᐟ
@@ -463,7 +485,6 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/futurestarkasa">futurest
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MissingTextuer">MissingTextuer</a> is Fangsworth .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ScagsHusband">ScagsHusband</a> is Scag .ᐟ.ᐟ
- 
 
 <!-- RE-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RESIDENT  ㅤEVIL}$
@@ -573,6 +594,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TheLongLongHoliday">TheL
 
  <!-- TOUHOU-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TOUHOU  ㅤPROJECT}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fallenssoul">fallensoul</a> is Youmu Konpaku .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/forgedshadows">forgedshadows</a> is Rumia .ᐟ.ᐟ
  
  <!-- UMAMUSUME-->
