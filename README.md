@@ -266,11 +266,15 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/antoneIIi">antoneIIi</a>
 
 <!-- FORSAKEN-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORSAKEN}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/0SEVN7">0SEVN7</a> is Jane Doe .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Aspenolia">Aspenolia</a> is Azurewrath .ᐟ.ᐟ
  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/casinosdebt">casinosdebt</a> is Lance .ᐟ.ᐟ
  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/D3V0TION">D3V0TION</a> is Two Time .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/dearvoidstar">dearvoidstar</a> is Noli .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Jeverus">Jeverus</a> is Slasher .ᐟ.ᐟ
 <br>
@@ -572,6 +576,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/antoneIIi">antoneIIi</a>
 
 <!--UT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{UNDERTALE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/0SEVN7">0SEVN7</a> is Sans .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fallenssoul">fallensoul</a> is Chara .ᐟ.ᐟ
 
 <!-- UUSMP-->
