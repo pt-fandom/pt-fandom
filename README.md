@@ -418,6 +418,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devourxchan">devourxchan
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/f1refist">f1refist</a> is Zoro .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Gajushi-TsM">Gajushi-TsM</a> is Trafalgar Law .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/HXTERICRANZZ">HXTERICRANZZ</a> is Luffy .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Stagfs">Stagfs</a> is Eustass Kidd .ᐟ.ᐟ
@@ -555,6 +557,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TheLongLongHoliday">TheL
 <!--BEATLES-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤBEATLES}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pawslennon">pawslennon</a> is John Lennon .ᐟ.ᐟ
+
+ <!-- TMIRB-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤMOON  ㅤI  ㅤROT  ㅤBEHIND}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/camrynrapidd">camrynrapidd</a> is Camryn Rapid .ᐟ.ᐟ
  
  <!-- TSHD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤSUMMER  ㅤHIKARU  ㅤDIED}$
