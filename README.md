@@ -316,6 +316,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/L0nleyOperator">L0nelyOp
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/livingforest">livingforest</a> is Jade Harley .ᐟ.ᐟ
 
+<!--HOUSE MD-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HOUSE  ㅤMD}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/doctor-chase">doctor-chase</a> is Robert Chase .ᐟ.ᐟ
+
 <!--JJBA-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{JOJO'S  ㅤBIZARRE  ㅤADVENTURE}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devourxchan">devourxchan</a> is Abbachio .ᐟ.ᐟ
@@ -360,9 +364,13 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MARVEL  ㅤCINEMATIC  ㅤUNIVERSE}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/2099s">2099s</a> is Miguel O'Hara .ᐟ.ᐟ
 <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/god-of-stories">god-of-stories</a> is Loki Laufeyson .ᐟ.ᐟ
+<br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/man0fMetal">man0fMetal</a> is Tony Stark .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SOILMENT">SOILMENT</a> is Wanda Maximoff .ᐟ.ᐟ
+<br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/thelasttwilight">thelasttwilight</a> is Johnny Storm .ᐟ.ᐟ
 <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Trickzterrr">Trickzterrr</a> is Ultron .ᐟ.ᐟ
 
@@ -431,6 +439,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/f1refist">f1refist</a> i
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Gajushi-TsM">Gajushi-TsM</a> is Trafalgar Law .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/HXTERICRANZZ">HXTERICRANZZ</a> is Luffy .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/princezammies">princezammies</a> is Red-haired Shanks .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Stagfs">Stagfs</a> is Eustass Kidd .ᐟ.ᐟ
 
