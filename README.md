@@ -254,7 +254,7 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilati
 
 <!--FNAF-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FIVE ㅤNIGHTS ㅤAT ㅤFREDDY'S}$
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/FEMTANYLX">FEMTANYLX</a> is Lola .ᐟ.ᐟ
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/FEMTANYLX">FEMTANYLX</a> is Toy Freddy .ᐟ.ᐟ
  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teamsIeep">teamsIeep</a> is Elizabeth Afton .ᐟ.ᐟ
 
