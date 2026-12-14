@@ -41,12 +41,12 @@ ${{\color{#d63062}\small{\textsf{To avoid spam: We will only accept GitHub users
   <div align="left">
 $${\color{#C2A3A3} 𝗪𝗵𝗲𝗻ㅤㅤ 𝘄𝗶𝗹𝗹 ㅤㅤ𝘁𝗵𝗶𝘀 ㅤㅤ𝗯𝗲 ㅤㅤ𝘂𝗽𝗱𝗮𝘁𝗲𝗱? }$$
     <br>
-    We will update this account almost every day. The latest we'll hold off updates would be 2 days. If it has been at least a week and you can't find your account then that means your profile didn't reach our standards and was rejected.
+    We will update this account almost every day. The latest we'll hold off updates for would be 2 days. If it has been at least a week and you can't find your account then that means your profile didn't reach our standards and was rejected.
     <br>
     <br>
 $${\color{#C2A3A3} 𝗪𝗵𝘆 ㅤㅤ𝘄𝗮𝘀 ㅤㅤ𝗜 ㅤㅤ𝗻𝗼𝘁 ㅤㅤ𝗮𝗰𝗰𝗲𝗽𝘁𝗲𝗱? }$$
     <br>
-    There a few reasons for this; firstly, we didn't think your profile was high effort enough. We WILL be judging every account on their effort and attractiveness. The prettier your GitHub profile, the more likely you will be accepted. Lazy GitHub profiles will have a risk of being ignored.
+    There are a few reasons for this; firstly, we didn't think your profile was high effort enough. We WILL be judging every account on their effort and attractiveness. The prettier your GitHub profile, the more likely you will be accepted. Lazy GitHub profiles will have a risk of being ignored.
     Second, we may have found something that might have deemed problematic on your account. To know more about what could categorised as problematic, refer to <a href="https://ptfandom.straw.page">our StrawPage</a> . 
     Third, we couldn't find your profile. Maybe you had typed your user wrong so I advise you to recheck our ata as we will inform if we couldn't find your profile. Kindly resend a request with the right user if this had happened.
     <br>
