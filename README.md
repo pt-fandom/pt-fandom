@@ -296,6 +296,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{GENSHIN  ㅤIMPACT}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/KUJOHS">KUJOHS</a> is Sandrone .ᐟ.ᐟ
  <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/paledove">paledove</a> is furina .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/scythe-phightingl0ver">scythe-phightingl0ver</a> is Sangonomiya Kokomi .ᐟ.ᐟ
 <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/shotgunsinners">shotgunsinners</a> is Kaeya .ᐟ.ᐟ
@@ -589,6 +591,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TheLongLongHoliday">TheL
 <!--BEATLES-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤBEATLES}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pawslennon">pawslennon</a> is John Lennon .ᐟ.ᐟ
+
+<!--TMR-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤMAZE  ㅤRUNNER}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/meichuu">meichuu</a> is Newt .ᐟ.ᐟ
 
  <!-- TMIRB-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤMOON  ㅤI  ㅤROT  ㅤBEHIND}$
