@@ -354,6 +354,12 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/farronhart">farronhart</
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LALALOOPSY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/siIenthiII">siIenthiII</a> is Jewel Sparkles .ᐟ.ᐟ
 
+<!--LF-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LIFE  ㅤSERIES}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/grian1">grian1</a> is Grian .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Stuck1n2016">Stuck1n2016</a> is InTheLittleWoods! .ᐟ.ᐟ
+
 <!--LC-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LIMBUS  ㅤCOMPANY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/THE-DREAMENDING">DREAMENDING</a> is Sancho .ᐟ.ᐟ
