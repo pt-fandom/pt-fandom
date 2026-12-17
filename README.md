@@ -154,9 +154,17 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/08clipse">08clipse</a> i
 <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/UnluckiestGamble">UnluckiestGamble</a> is Nikolai Gogol .ᐟ.ᐟ
 
+<!--COD-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{CALL  ㅤOF  ㅤDUTY}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/vladzej">vladzej</a> is Makarov .ᐟ.ᐟ
+
 <!--chiikawa-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{CHIIKAWA}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/andreslopper">andreslopper</a> is Shisa .ᐟ.ᐟ
+
+<!--CCs-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{CONTENT  ㅤCREATOR}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/slimeciclee">slimeciclee</a> is Slimecicle .ᐟ.ᐟ
 
 <!--CH-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{COUNTRYHUMANS}$
@@ -200,9 +208,11 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/stinkyrustyfork">stinkyr
 
 <!--DANGANRONPA-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DANGANRONPA}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/H3venly">H3venly</a> is Kokichi Oma .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kawaiipuppymalcolm">kawaiipuppymalcolm</a> is Kazuichi Soda .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Celestia Ludenberg .ᐟ.ᐟ
-<br>
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kawaiipuppymalcolm">kawaiipuppymalcolm</a> is Kazuichi Soda .ᐟ.ᐟ
 
 <!--DC-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DC}$
@@ -267,6 +277,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Crazybloxer">Crazybloxer
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/albonalmond">albonaalmond</a> is Alex Albon .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/antoneIIi">antoneIIi</a> is Oscar Piastri .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/R0DRICK-HEFFLEY">R0DRICK-HEFFLEY</a> is Max Verstappen ! .ᐟ.ᐟ
 
 <!-- FORSAKEN-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FORSAKEN}$
@@ -388,6 +400,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</
   <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CloveredFields">CloveredFields</a> is Directorfies .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/grian1">grian1</a> is Grian .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Gatita-here">Gatita-here</a> is GroxMC .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/heartfall">heartfall</a> is SmallishBeans .ᐟ.ᐟ
@@ -399,6 +413,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pupmikaw">pupmikaw</a> i
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sa9arata">sa9arata</a> is Saparata .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sp2ke">sp2ke</a> is Spoke .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Stuck1n2016">Stuck1n2016</a> is InTheLittleWoods! .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theleaderofnull">theleaderofnull</a> is TheRealSquiddo .ᐟ.ᐟ
 <br>
@@ -470,11 +486,13 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 
 <!--POKEMON-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{POKEMON}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/AetherParadise">AetherParadise</a> is Diantha .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cashreggister">cashreggister</a> is Goomy .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/naturalharmoniaa">naturalharmonicaa</a> is Natural Harmonia Gropius .ᐟ.ᐟ
  
-
+<!--PHM-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PROJECT  ㅤHAIL  ㅤMARY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ann1hilation">ann1hilation</a> is Ryland Grace .ᐟ.ᐟ
 
@@ -577,6 +595,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TheLongLongHoliday">TheL
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SwansSorrow">SwansSorrow</a> is Christian Brutal Sniper .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/T0R4X">T0R4X</a> is Medic .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Travvissrapidd">Travvossrapidd</a> is Sniper .ᐟ.ᐟ
 
 <!-- TMNT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TEENAGE  ㅤMUTANT  ㅤNINJA  ㅤTURTLES}$
@@ -590,6 +610,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TheLongLongHoliday">TheL
 
 <!--BEATLES-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤBEATLES}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kooiliosps">kooiliosps</a> is George Harrison .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pawslennon">pawslennon</a> is John Lennon .ᐟ.ᐟ
 
 <!--TMR-->
@@ -613,6 +635,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TheLongLongHoliday">TheL
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fallenssoul">fallensoul</a> is Youmu Konpaku .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/forgedshadows">forgedshadows</a> is Rumia .ᐟ.ᐟ
+
+<!--TRANSFORMERS-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TRANSFORMERS}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CherrieJam">CherrieJam</a> is Windblade .ᐟ.ᐟ
  
  <!-- UMAMUSUME-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{UMAMUSUME}$
