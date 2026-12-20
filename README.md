@@ -156,7 +156,7 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/08clipse">08clipse</a> i
 
 <!--COD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{CALL  ㅤOF  ㅤDUTY}$
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/soapgaz">soapgez</a> is Simon Riley .ᐟ.ᐟ
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/soapgaz">soapgaz</a> is Simon Riley .ᐟ.ᐟ
  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/vladzej">vladzej</a> is Makarov .ᐟ.ᐟ
 
