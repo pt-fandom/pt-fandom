@@ -367,6 +367,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NARCISSISTICPERSONALITYD
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KINGDOM  ㅤHEARTS}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/farronhart">farronhart</a> is Riku .ᐟ.ᐟ
 
+<!--KINITOPET-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{KINITOPET}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/BIPH3NYL">BIPH3NYL</a> is Kinito .ᐟ.ᐟ
+
 <!-- LALALOOPSY-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LALALOOPSY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/siIenthiII">siIenthiII</a> is Jewel Sparkles .ᐟ.ᐟ
@@ -623,9 +627,11 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHER
 
 <!-- SPOOKY MONTH-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SPOOKY  ㅤMONTH}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/BIPH3NYL">BIPH3NYL</a> is Jaune .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">NocturnalWhisper</a> is Skid's Dad .ᐟ.ᐟ
 <br>
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Theamountoftearsiveunshed">Theamountoftearsiveunshed</a> is Lily .ᐟ.ᐟ
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Theamountoftearsiveunshed">Theamountoftearsiveunshed</a> is Lila .ᐟ.ᐟ
 
 <!--STAR TREK-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{STAR  ㅤTREK}$
