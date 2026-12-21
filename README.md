@@ -549,9 +549,11 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/futurestarkasa">futurest
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{QSMP}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/rickgriimes">rickgriimes</a> is Cellbit .ᐟ.ᐟ
 
-<!--RANFREN-->
+ 
+<!--RANFREN
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RANFREN}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/GORGEOUSGIRLGENIUS">GORGEOUSGIRLGENIUS</a> is Nyon .ᐟ.ᐟ
+ -->
 
 <!--REGRETEVATOR-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{REGRETEVATOR}$
