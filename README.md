@@ -242,6 +242,11 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/waynesheir">waynesheir</
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DEAD  ㅤBY  ㅤDAYLIGHT}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Enveiled">Enveiled</a> is Ghostface (Danny Johnson) .ᐟ.ᐟ
 
+<!--DN-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DEATH  ㅤNOTE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/vanyamisa">vanyamisa</a> is Misa Amane .ᐟ.ᐟ
+
+
 <!--DMC-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DEVIL  ㅤMAY  ㅤCRY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Yorii-fu">Yorii-fu</a> is Dante Sparda .ᐟ.ᐟ
@@ -385,6 +390,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/THE-DREAMENDING">DREAMEN
 <!--LOBOTOMY CORP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LOBOTOMY  ㅤCORPORATION}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/lcorp-wingfounder">lcorp-wingfounder</a> is Ayin .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/WhenTheSUNdreams">WhenTheSUNdreams</a> is Gebura .ᐟ.ᐟ
 
 <!--Loomian Legacy-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LOOMIAN  ㅤLEGACY}$
@@ -396,6 +403,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teIemachus">teIemachus</
 
 <!--LOVE AND DEEPSPACE-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LOVE  ㅤAND  ㅤDEEPSPACE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/lovelydrug">lovelydrug</a> is Sylus .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</a> is Rafayel .ᐟ.ᐟ
 
 <!--MCU-->
@@ -523,6 +532,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cashreggister">cashreggister</a> is Goomy .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/naturalharmoniaa">naturalharmonicaa</a> is Natural Harmonia Gropius .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TtenshiGuardian">TtenshiGuardian</a> is Rayquaza .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/wingedcalamity">wingedcalamity</a> is Absol .ᐟ.ᐟ
  
 <!--PHM-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PROJECT  ㅤHAIL  ㅤMARY}$
@@ -607,6 +620,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHER
 <!-- SPOOKY MONTH-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SPOOKY  ㅤMONTH}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">NocturnalWhisper</a> is Skid's Dad .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Theamountoftearsiveunshed">Theamountoftearsiveunshed</a> is Lily .ᐟ.ᐟ
 
 <!--STAR TREK-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{STAR  ㅤTREK}$
