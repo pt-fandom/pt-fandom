@@ -533,6 +533,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/naturalharmoniaa">naturalharmonicaa</a> is Natural Harmonia Gropius .ᐟ.ᐟ
  <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/palletshipping">palletshipping</a> is Gary Oak .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TtenshiGuardian">TtenshiGuardian</a> is Rayquaza .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/wingedcalamity">wingedcalamity</a> is Absol .ᐟ.ᐟ
