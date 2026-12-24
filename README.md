@@ -194,9 +194,13 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cherishedblanket">cheris
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CosmoThePastryy">CosmoThePastryy</a> is Cosmo The Pastry .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/dandycusdancifer">dandycusdancifer</a> is Dandy .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devanreedirl">devanreedirl</a> is Devan Reed .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/glistenzy">glistenzy</a> is Glisten .ᐟ.ᐟ 🐰
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/GrimEmbrace">GrimEmbrace</a> is Vee .ᐟ.ᐟ 🐰
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/hauntwick">hauntwick</a> is Soulvester .ᐟ.ᐟ
 <br>
@@ -244,8 +248,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Enveiled">Enveiled</a> i
 
 <!--DN-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DEATH  ㅤNOTE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/G0reology">G0reology</a> is Matt (Mail Jeevas) .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/vanyamisa">vanyamisa</a> is Misa Amane .ᐟ.ᐟ
-
 
 <!--DMC-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DEVIL  ㅤMAY  ㅤCRY}$
@@ -273,6 +278,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/vxgetaics">vxgetaics</a>
 
 <!--ETM-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{EPIC  ㅤTHE  ㅤMUSICAL}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ariri-chan">ariri-chan</a> is Polites .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Circe .ᐟ.ᐟ
 
 <!--FOHGTH CLUB-->
@@ -343,6 +350,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/livingforest">livingfore
 
 <!-- HOMESTUCK-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HOMESTUCK}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fuchsiabardofhope">fuchsiabardofhope</a> is Karkat .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/L0nleyOperator">L0nelyOperator</a> is John Egbert .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/livingforest">livingforest</a> is Jade Harley .ᐟ.ᐟ
@@ -377,9 +386,13 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/siIenthiII">siIenthiII</
 
 <!--LF-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{LIFE  ㅤSERIES}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cherrifired">cherrifired</a> is Cherrifire .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/grian1">grian1</a> is Grian .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/heartfall">heartfall</a> is SmallishBeans .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/p-ssimistic">p-ssimistic</a> is Smajor1995 .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Rourouslab">Rourouslab</a> is EthoSlab .ᐟ.ᐟ
 <br>
@@ -435,6 +448,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MCYT}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/B00SF3R">B00SF3R</a> is Boosfer .ᐟ.ᐟ
   <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cherrifired">cherrifired</a> is Cherrifire .ᐟ.ᐟ
+  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CloveredFields">CloveredFields</a> is Directorfies .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/grian1">grian1</a> is Grian .ᐟ.ᐟ
@@ -457,6 +472,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Stuck1n2016">Stuck1n2016
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theleaderofnull">theleaderofnull</a> is TheRealSquiddo .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/T-wenty-four">T-wenty-four</a> is FroggyDudeMC .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/viimsey">viimsey</a> is Ashswag .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/wifiesh">wifiesh</a> is Wifies .ᐟ.ᐟ
@@ -470,6 +487,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Kane204">Kane204</a> is 
 <!--MCSM-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MINECRAFT:  ㅤSTORY  ㅤMODE}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/orderofthepig">orderofthepig</a> is Jesse .ᐟ.ᐟ
+
+<!--MC HORROR MOD-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MINECRAFT  ㅤHORROR  ㅤMOD}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DELUXEB0MB">DELUXEB0MB</a> is The Man from the Shadows .ᐟ.ᐟ
 
 <!--MIRACULOUS-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MIRACULOUS  ㅤLADYBUG}$
@@ -535,6 +556,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cashreggister">cashreggister</a> is Goomy .ᐟ.ᐟ
  <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/creampufflings">creampufflings</a> is Silver .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/naturalharmoniaa">naturalharmonicaa</a> is Natural Harmonia Gropius .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/palletshipping">palletshipping</a> is Gary Oak .ᐟ.ᐟ
@@ -564,6 +587,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/futurestarkasa">futurest
 <!--REGRETEVATOR-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{REGRETEVATOR}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/blindidolworship">blindidolworship</a> is Wallter Brickstone .ᐟ.ᐟ
+ <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fuchsiabardofhope">fuchsiabardofhope</a> is Infected .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MissingTextuer">MissingTextuer</a> is Fangsworth .ᐟ.ᐟ
  <br>
@@ -613,6 +638,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHER
  
  <!-- SOUTH PARK-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SOUTH  ㅤPARK}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ariri-chan">ariri-chan</a> is Heidi Turner .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/astronocompass">astronocompass</a> is Kyle Broflovski .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/black-sh33p">black-sh33p</a> is Tweek Tweak .ᐟ.ᐟ
