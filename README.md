@@ -228,6 +228,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> i
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DC}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/bannysuperman">bannysuperman</a> is Superman .ᐟ.ᐟ
  <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/courtofgotham">courtofgotham</a> is Gotham City .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DucksEatBreads">DucksEatBreads</a> is John Constatine .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/hood-net">hood-net</a> is Jason Todd .ᐟ.ᐟ
