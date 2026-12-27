@@ -198,9 +198,11 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/dandycusdancifer">dandyc
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devanreedirl">devanreedirl</a> is Devan Reed .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/founderarthur">founderarthur</a> is Arthur Walton .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/glistenzy">glistenzy</a> is Glisten .ᐟ.ᐟ 🐰
 <br>
-$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/GrimEmbrace">GrimEmbrace</a> is Vee .ᐟ.ᐟ 🐰
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/GrimEmbrace">GrimEmbrace</a> is Vee .ᐟ.ᐟ 
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/hauntwick">hauntwick</a> is Soulvester .ᐟ.ᐟ
 <br>
@@ -221,8 +223,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/stinkyrustyfork">stinkyr
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/H3venly">H3venly</a> is Kokichi Oma .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kawaiipuppymalcolm">kawaiipuppymalcolm</a> is Kazuichi Soda .ᐟ.ᐟ
- <br>
+ <!--
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Celestia Ludenberg .ᐟ.ᐟ
+-->
 
 <!--DC-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DC}$
@@ -281,8 +284,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/vxgetaics">vxgetaics</a>
 <!--ETM-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{EPIC  ㅤTHE  ㅤMUSICAL}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ariri-chan">ariri-chan</a> is Polites .ᐟ.ᐟ
- <br>
+ <!--
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Circe .ᐟ.ᐟ
+-->
 
 <!--FOHGTH CLUB-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{FIGHT ㅤCLUB}$
@@ -345,6 +349,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/xxleoloserxx">xxleoloserxx</a> is Barbara .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zandiik">zandiik</a> is Dotorre .ᐟ.ᐟ
+
+<!--HAIKYU-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HAIKYUU!!}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kogagoshi">kogagoshi</a> is Tsutomu Goshiki .ᐟ.ᐟ
 
 <!-- HILDA-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HILDA}$
@@ -450,6 +458,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{MCYT}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/B00SF3R">B00SF3R</a> is Boosfer .ᐟ.ᐟ
   <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Chemicalshot">Chemicalshot</a> is Wemmbu .ᐟ.ᐟ
+  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/cherrifired">cherrifired</a> is Cherrifire .ᐟ.ᐟ
   <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/CloveredFields">CloveredFields</a> is Directorfies .ᐟ.ᐟ
@@ -459,6 +469,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/grian1">grian1</a> is Gr
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Gatita-here">Gatita-here</a> is GroxMC .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/heartfall">heartfall</a> is SmallishBeans .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/lanceybro">lanceybro</a> is NearlyAvery .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/panacealove">panacealove</a> is Parrotx2 .ᐟ.ᐟ
 <br>
@@ -632,6 +644,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHER
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SHOVELWARE  ㅤBRAIN  ㅤGAME}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/OV-ERTIME">OV-ERTIME</a> is Dancing Banana .ᐟ.ᐟ
 
+<!--SILVER PLACE-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SILVER  ㅤPLACE}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fragileflaw">fragileflaw</a> is Argos .ᐟ.ᐟ
+
 <!--SMG4-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SMG4}$
   $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MxPuzzles">MxPuzzles</a> is Mr. Wpnz .ᐟ.ᐟ
@@ -652,6 +668,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ariri-chan">ariri-chan</
  <br>
   $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/jimthann">jimthann</a> is Clyde Donovan .ᐟ.ᐟ
  <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/saiiyori">saiiyori</a> is Wendy Testaburger .ᐟ.ᐟ
+ <br>
   $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/terrancemephesto">terrancemephesto</a> is Jason White .ᐟ.ᐟ
 
 <!-- SPOOKY MONTH-->
@@ -661,6 +679,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ariri-chan">ariri-chan</
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NocturnalWhisper">NocturnalWhisper</a> is Skid's Dad .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Theamountoftearsiveunshed">Theamountoftearsiveunshed</a> is Lila .ᐟ.ᐟ
+
+<!--STARDEW-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{STARDEW  ㅤVALLEY}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fragileflaw">fragileflaw</a> is Sebastian .ᐟ.ᐟ
 
 <!--STAR TREK-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{STAR  ㅤTREK}$
@@ -711,6 +733,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TheLongLongHoliday">TheL
  <!-- TSHD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{THE  ㅤSUMMER  ㅤHIKARU  ㅤDIED}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Vivsiex">Vivsiex</a> is Hikaru .ᐟ.ᐟ
+
+<!--TOKIO HOTEL-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TOKIO  ㅤHOTEL}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ivokltz">ivokltz</a> is Tom Kaulitz .ᐟ.ᐟ
 
  <!-- TOKYO REVENGERS-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{TOKYO  ㅤREVENGERS}$
