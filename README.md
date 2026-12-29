@@ -148,6 +148,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/FEMTANYLX">FEMTANYLX</a>
  <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/LAWRlE">LAWRIE</a> is Lawrie .ᐟ.ᐟ
 
+<!--BOF-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{BUNCH  ㅤOF  ㅤFRIENDS}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/piso4">piso4</a> is Coy Piso .ᐟ.ᐟ
+
 <!--BSD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{BUNGO  ㅤSTRAY  ㅤDOGS}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/08clipse">08clipse</a> is Osamu Dazai .ᐟ.ᐟ
@@ -162,6 +166,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/vladzej">vladzej</a> is 
 
 <!--CHAINSAW-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{CHAINSAW  ㅤMAN}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ceoofpoprockz">ceoofpoprockz</a> is Denji .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/mydearmeIancholy">mydearmeIancholy</a> is Power .ᐟ.ᐟ
 
 <!--chiikawa-->
@@ -261,6 +267,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/vanyamisa">vanyamisa</a>
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DEVIL  ㅤMAY  ㅤCRY}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Yorii-fu">Yorii-fu</a> is Dante Sparda .ᐟ.ᐟ
 
+<!--Dialtown-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DIALTOWN}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/harrytruther">harrytruther</a> is Randy Jade .ᐟ.ᐟ
+
 <!--DOD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DIE  ㅤOF  ㅤDEATH}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/dr-vanta">dr-vanta</a> is Artful .ᐟ.ᐟ
@@ -324,6 +334,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/dearvoidstar">dearvoidst
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Jeverus">Jeverus</a> is Slasher .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NariTheMakoSh4rk">NariTheMakoSh4rk</a> is Contractee .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/SONNELLINOENTHUSIAST">SONNELLINOENRHUSIAST</a> is Mafioso .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/theultimatekohamster">theultimatekohamster</a> is iTrapped .ᐟ.ᐟ
@@ -349,6 +361,12 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/xxleoloserxx">xxleoloserxx</a> is Barbara .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zandiik">zandiik</a> is Dotorre .ᐟ.ᐟ
+
+<!--GNB-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{GUTS  ㅤAND  ㅤBLACKPOWDER}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Ham-milton">Ham-milton</a> is Scared French Soldier .ᐟ.ᐟ
+ <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Heart0fGold">Heart0fGold</a> is Karl .ᐟ.ᐟ
 
 <!--HAIKYU-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HAIKYUU!!}$
@@ -379,6 +397,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/devourxchan">devourxchan
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NARCISSISTICPERSONALITYDISORDER">NARCISSISTICPERSONALITYDISORDER</a> is Diego  Brando .ᐟ.ᐟ
 <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/siIverchariot">siLverchariot</a> is Jean Pierre Polnareff .ᐟ.ᐟ
+
+<!--JJK-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{JUJUTSU  ㅤKAISEN}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ceoofpoprockz">ceoofpoprockz</a> is Kenjaku .ᐟ.ᐟ
 
 <!--KEVIN SPENCER-->
 
@@ -476,6 +498,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/panacealove">panacealove
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pupmikaw">pupmikaw</a> is JamatoP .ᐟ.ᐟ
 <br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/pupphen">pupphen</a> is Mapicc .ᐟ.ᐟ
+<br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Rourouslab">Rourouslab</a> is EthoSlab .ᐟ.ᐟ
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/sa9arata">sa9arata</a> is Saparata .ᐟ.ᐟ
@@ -520,6 +544,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/teamsIeep">teamsIeep</a>
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{NEEDY  ㅤSTREAMER  ㅤOVERLOAD}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/kaangeI">kaangeI</a> is K-angel .ᐟ.ᐟ
 
+<!--NULLSCAPE-->
+## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{NULLSCAPE}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/FormerGardens">FormerGardens</a> is Sam .ᐟ.ᐟ
+
 <!--ORV-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{OMNISCIENT  ㅤREADER'S  ㅤVIEWPOINT}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/applemorph">applemorph</a> is Kim Dokja .ᐟ.ᐟ
@@ -548,7 +576,7 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 
 <!--PERSONA 5-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PERSONA  ㅤ5}$
- $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/AMAMlYA">AMAMIYA</a> is Ren Amamiya .ᐟ.ᐟ
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/wireveil">wireveil</a> is Ren Amamiya .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/infoslov">infoslov</a> is Goro Akechi .ᐟ.ᐟ
 
