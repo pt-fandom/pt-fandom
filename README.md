@@ -681,7 +681,11 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHER
   $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MxPuzzles">MxPuzzles</a> is Mr. Wpnz .ᐟ.ᐟ
  <br>
   $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/PuzzIeVision">PuzzIeVision</a> is Mr. Puzzle .ᐟ.ᐟ
- 
+
+<!--SONIC THE SOEMASDH-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SONIC  ㅤTHE  ㅤHEDGEHOG}$
+  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/aprettywreck">aprettywreck</a> is Sonic The Hedgehog .ᐟ.ᐟ
+
  <!-- SOUTH PARK-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SOUTH  ㅤPARK}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ariri-chan">ariri-chan</a> is Heidi Turner .ᐟ.ᐟ
