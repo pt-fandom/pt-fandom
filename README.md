@@ -265,6 +265,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/vanyamisa">vanyamisa</a>
 
 <!--DMC-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{DEVIL  ㅤMAY  ㅤCRY}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/vraxyn">vraxyn</a> is Nero Sparda .ᐟ.ᐟ
+ <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Yorii-fu">Yorii-fu</a> is Dante Sparda .ᐟ.ᐟ
 
 <!--Dialtown-->
@@ -348,6 +350,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/zv6k">zv6k</a> is Noob .
 
 <!-- GENSHIN IMPACT-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{GENSHIN  ㅤIMPACT}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Crab-Lunch">Crab-Lunch</a> is Flins .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/KUJOHS">KUJOHS</a> is Sandrone .ᐟ.ᐟ
  <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/paledove">paledove</a> is furina .ᐟ.ᐟ
@@ -384,9 +388,19 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/L0nleyOperator">L0nelyOp
 <br>
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/livingforest">livingforest</a> is Jade Harley .ᐟ.ᐟ
 
+<!--HSR-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HONKAI  ㅤSTAR  ㅤRAIL}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/mydeiirl">mydeiirl</a> is Mydei .ᐟ.ᐟ
+<br>
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TIDE11Q">TIDE11Q</a> is Phainon .ᐟ.ᐟ
+
 <!--HOUSE MD-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{HOUSE  ㅤMD}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/doctor-chase">doctor-chase</a> is Robert Chase .ᐟ.ᐟ
+
+<!--INAZUMA 11-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{INAZUMA  ㅤELEVEN}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/vraxyn">vraxyn</a> is Matsukaze Tenma .ᐟ.ᐟ
 
 <!--JJBA-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{JOJO'S  ㅤBIZARRE  ㅤADVENTURE}$
@@ -461,6 +475,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/TeaReverie">TeaReverie</
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/2099s">2099s</a> is Miguel O'Hara .ᐟ.ᐟ
 <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/god-of-stories">god-of-stories</a> is Loki Laufeyson .ᐟ.ᐟ
+<br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/juhnbaek">juhnbaek</a> is Xu Shangchi .ᐟ.ᐟ
 <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/man0fMetal">man0fMetal</a> is Tony Stark .ᐟ.ᐟ
  <br>
@@ -618,9 +634,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/futurestarkasa">futurest
 
 <!--QSMP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{QSMP}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/P1NKIEPROMI2E">P1NKIEPROMI2E</a> is Quackity .ᐟ.ᐟ
+ <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/rickgriimes">rickgriimes</a> is Cellbit .ᐟ.ᐟ
 
- 
 <!--RANFREN
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{RANFREN}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/GORGEOUSGIRLGENIUS">GORGEOUSGIRLGENIUS</a> is Nyon .ᐟ.ᐟ
@@ -672,10 +689,14 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHER
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SHOVELWARE  ㅤBRAIN  ㅤGAME}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/OV-ERTIME">OV-ERTIME</a> is Dancing Banana .ᐟ.ᐟ
 
-<!--SILVER PLACE-->
- ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SILVER  ㅤPLACE}$
+<!--SILVER PALACE-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SILVER  ㅤPALACE}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fragileflaw">fragileflaw</a> is Argos .ᐟ.ᐟ
 
+<!--SLENDYTUBS-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SLENDYTUBBIES}$
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/DreamsAndRJX">DreamsAndRJX</a> is Lieutenant Finn .ᐟ.ᐟ
+ 
 <!--SMG4-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{SMG4}$
   $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/MxPuzzles">MxPuzzles</a> is Mr. Wpnz .ᐟ.ᐟ
@@ -799,6 +820,10 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/fallenssoul">fallensoul<
 <!-- UUSMP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{UNSTABLE ㅤUNIVERSE ㅤSMP}$
 $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/themacewielder">themacewielder</a> is Wemmbu .ᐟ.ᐟ
+
+<!--WAF-->
+ ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{WE ㅤHAPPY ㅤFEW}$
+$${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/GoalieInterference">GoalieInterference</a> is Foggy Jack .ᐟ.ᐟ
 
 <!--WAAPP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{WORK  ㅤAT  ㅤA  ㅤPIZZA  ㅤPLACE}$
