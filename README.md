@@ -576,9 +576,9 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/firepupp">firepupp</a> i
 
 <!--PERSONA 5-->
 ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PERSONA  ㅤ5}$
- $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/wireveil">wireveil</a> is Ren Amamiya .ᐟ.ᐟ
- <br>
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/infoslov">infoslov</a> is Goro Akechi .ᐟ.ᐟ
+ <br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/wireveil">wireveil</a> is Ren Amamiya .ᐟ.ᐟ
 
 <!--PETSCOP-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{PETSCOP}$
