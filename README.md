@@ -415,6 +415,8 @@ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/NARCISSISTICPERSONALITYD
 <!--JJK-->
  ## $\color{#C2A3A3}{✮⋆˙}$ $\color{#B7786B}{JUJUTSU  ㅤKAISEN}$
  $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/ceoofpoprockz">ceoofpoprockz</a> is Kenjaku .ᐟ.ᐟ
+<br>
+ $${\color{#FFCCAF} 𖦹 }$$ <a href="https://github.com/Suguru-getos">Suguru-getos</a> is Suguru Geto .ᐟ.ᐟ
 
 <!--KEVIN SPENCER-->
 
